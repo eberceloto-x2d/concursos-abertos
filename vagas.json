@@ -10,6 +10,16 @@
         "data_texto": null
     },
     {
+        "titulo": "[PCI] IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
+        "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+        "resumo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística 27279 vagas até R$ 4.370,00RecenseadorFundamental Prorrogado até30/11/2026",
+        "salario_texto": "R$ 4.370,00",
+        "salario_numero": 4370.0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] Ministério da Saúde",
         "link": "https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
         "resumo": "Ministério da Saúde 300 vagas até R$ 10.354,29Vários CargosSuperior 14/12/2026",
@@ -252,12 +262,12 @@
     {
         "titulo": "[PCI] FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
         "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-cargos-de-nivel-superior-com-ganhos-de-12-1-mil",
-        "resumo": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar SP 5 vagas até R$ 12.154,19Enfermeiro, Analista de Sistemas Júnior, MédicoSuperior 29/11 a08/12/2026",
+        "resumo": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar SP 5 vagas até R$ 12.154,19Enfermeiro, Analista de Sistemas Júnior, MédicoSuperior 08/12/2026",
         "salario_texto": "R$ 12.154,19",
         "salario_numero": 12154.19,
         "uf": "SP",
-        "data_limite": "2026-11-29",
-        "data_texto": "29/11/2026"
+        "data_limite": "2026-12-08",
+        "data_texto": "08/12/2026"
     },
     {
         "titulo": "[PCI] FSA - Fundação Santo André",
@@ -358,16 +368,6 @@
         "uf": "SP",
         "data_limite": "2026-12-21",
         "data_texto": "21/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura da Estância Balneária de Itanhaém",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio",
-        "resumo": "Prefeitura da Estância Balneária de Itanhaém SP 33 vagas até R$ 2.662,00Vários CargosFundamental / Médio 28/11/2026",
-        "salario_texto": "R$ 2.662,00",
-        "salario_numero": 2662.0,
-        "uf": "SP",
-        "data_limite": "2026-11-28",
-        "data_texto": "28/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura da Estância Turística de Brotas",
@@ -1191,16 +1191,6 @@
     },
     {
         "titulo": "[PCI] CMTC - Companhia Municipal de Transportes Coletivos",
-        "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-45-vagas-para-motorista-de-articulado",
-        "resumo": "CMTC - Companhia Municipal de Transportes Coletivos RJ 45 vagas até R$ 4.310,48Motorista de articuladoFundamental 28/11/2026",
-        "salario_texto": "R$ 4.310,48",
-        "salario_numero": 4310.48,
-        "uf": "RJ",
-        "data_limite": "2026-11-28",
-        "data_texto": "28/11/2026"
-    },
-    {
-        "titulo": "[PCI] CMTC - Companhia Municipal de Transportes Coletivos",
         "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
         "resumo": "CMTC - Companhia Municipal de Transportes Coletivos RJ 100 vagas até R$ 3.592,09MotoristaFundamental 30/11 a05/12/2026",
         "salario_texto": "R$ 3.592,09",
@@ -1868,6 +1858,16 @@
         "uf": "MG",
         "data_limite": "2026-12-17",
         "data_texto": "17/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Recreio",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-recreio-mg-abre-processo-seletivo-para-monitor-escolar-e-motorista",
+        "resumo": "Prefeitura de Recreio MG 2 vagas até R$ 1.735,35Monitor Escolar, MotoristaFundamental / Médio / Superior 10 a16/12/2026",
+        "salario_texto": "R$ 1.735,35",
+        "salario_numero": 1735.35,
+        "uf": "MG",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] Prefeitura de Salto da Divisa",
@@ -2960,16 +2960,6 @@
         "data_texto": "06/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Armazém",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-armazem-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-        "resumo": "Prefeitura de Armazém SC Cadastro de Reserva até R$ 4.674,45Auxiliar de Serviços Gerais, ProfessorFundamental / Superior 28/11/2026",
-        "salario_texto": "R$ 4.674,45",
-        "salario_numero": 4674.45,
-        "uf": "SC",
-        "data_limite": "2026-11-28",
-        "data_texto": "28/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Arroio Trinta",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-trinta-sc-abre-processos-seletivos-com-salarios-de-ate-7221",
         "resumo": "Prefeitura de Arroio Trinta SC 2 vagas até R$ 7.221,38Vários CargosMédio / Técnico / Superior 06/12/2026",
@@ -3340,16 +3330,6 @@
         "data_texto": "07/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Nova Trento",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas",
-        "resumo": "Prefeitura de Nova Trento SC Cadastro de reserva até R$ 14.189,97Vários CargosFundamental / Médio / Técnico / Superior 28/11/2026",
-        "salario_texto": "R$ 14.189,97",
-        "salario_numero": 14189.97,
-        "uf": "SC",
-        "data_limite": "2026-11-28",
-        "data_texto": "28/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Nova Veneza",
         "link": "https://www.pciconcursos.com.br/noticias/municipio-de-nova-veneza-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
         "resumo": "Prefeitura de Nova Veneza SC 40 vagas até R$ 5.130,63Vários CargosFundamental / Médio / Superior 02/12/2026",
@@ -3528,16 +3508,6 @@
         "uf": "SC",
         "data_limite": "2026-12-23",
         "data_texto": "23/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Tijucas",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao",
-        "resumo": "Prefeitura de Tijucas SC 250 vagas até R$ 3.847,97Professor Nível II, Auxiliar de Sala, Auxiliar de Vida EscolarMédio / Superior 13/11/2026",
-        "salario_texto": "R$ 3.847,97",
-        "salario_numero": 3847.97,
-        "uf": "SC",
-        "data_limite": "2026-11-13",
-        "data_texto": "13/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Tijucas",
@@ -4290,16 +4260,6 @@
         "data_texto": "23/12/2026"
     },
     {
-        "titulo": "[PCI] IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-        "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-        "resumo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística BA 27279 vagas até R$ 4.370,00RecenseadorFundamental Prorrogado até30/11/2026",
-        "salario_texto": "R$ 4.370,00",
-        "salario_numero": 4370.0,
-        "uf": "BA",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[PCI] Prefeitura de Formosa do Rio Preto",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-rio-preto-ba-abre-processo-seletivo-para-profissionais-da-saude",
         "resumo": "Prefeitura de Formosa do Rio Preto BA 68 vagas até R$ 1.808,33Vários CargosEnsino Técnico 29/11/2026",
@@ -4658,6 +4618,16 @@
         "uf": "PE",
         "data_limite": "2026-12-23",
         "data_texto": "23/12/2026"
+    },
+    {
+        "titulo": "[PCI] Secretaria Municipal de Saúde de Jataúba",
+        "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+        "resumo": "Secretaria Municipal de Saúde de Jataúba PE 13 vagas até R$ 1.621,00Agente Comunitário de Saúde, Agente Comunitário de EndemiasEnsino Médio 01 a15/12/2026",
+        "salario_texto": "R$ 1.621,00",
+        "salario_numero": 1621.0,
+        "uf": "PE",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] Câmara de São João do Piauí",
