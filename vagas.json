@@ -10,16 +10,6 @@
         "data_texto": null
     },
     {
-        "titulo": "[PCI] IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-        "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-        "resumo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística 27279 vagas até R$ 4.370,00RecenseadorFundamental Prorrogado até30/11/2026",
-        "salario_texto": "R$ 4.370,00",
-        "salario_numero": 4370.0,
-        "uf": "Nacional/Outros",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[PCI] Ministério da Saúde",
         "link": "https://www.pciconcursos.com.br/noticias/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
         "resumo": "Ministério da Saúde 300 vagas até R$ 10.354,29Vários CargosSuperior 14/12/2026",
@@ -50,6 +40,16 @@
         "data_texto": "17/11/2026"
     },
     {
+        "titulo": "[PCI] IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
+        "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+        "resumo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística 27279 vagas até R$ 4.370,00RecenseadorFundamental Prorrogado até30/11/2026",
+        "salario_texto": "R$ 4.370,00",
+        "salario_numero": 4370.0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] TRF3 - Tribunal Regional Federal da 3ª Região",
         "link": "https://www.pciconcursos.com.br/noticias/trf3-sp-ms-retifica-concurso-publico-para-analistas-e-tecnicos-judiciarios",
         "resumo": "TRF3 - Tribunal Regional Federal da 3ª Região 11 vagas até R$ 20.013,11Analista Judiciário, Técnico JudiciárioTécnico / Superior 23/11/2026",
@@ -71,13 +71,13 @@
     },
     {
         "titulo": "[PCI] PM - Polícia Militar do Estado de São Paulo",
-        "link": "https://www.pciconcursos.com.br/noticias/policia-militar-sp-abre-2000-vagas-para-aluno-soldado",
-        "resumo": "PM - Polícia Militar do Estado de São Paulo SP 2.000 vagas até R$ 5.482,21Aluno-Soldado PMEnsino Médio 22/12/2026",
-        "salario_texto": "R$ 5.482,21",
-        "salario_numero": 5482.21,
+        "link": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+        "resumo": "PM - Polícia Militar do Estado de São Paulo SP 2000 vagas até R$ 5.482,51Aluno-Soldado PMEnsino Médio Prorrogado até07/01/2027",
+        "salario_texto": "R$ 5.482,51",
+        "salario_numero": 5482.51,
         "uf": "SP",
-        "data_limite": "2026-12-22",
-        "data_texto": "22/12/2026"
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] Prefeitura da Estância Turística de Guaratinguetá",
@@ -118,16 +118,6 @@
         "uf": "SP",
         "data_limite": "2027-01-04",
         "data_texto": "04/01/2027"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Leme",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leme-sp-abre-concurso-publico-com-salarios-de-ate-13359",
-        "resumo": "Prefeitura de Leme SP 29 vagas até R$ 13.359,44Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 13.359,44",
-        "salario_numero": 13359.44,
-        "uf": "SP",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] SETEC - Serviços Técnicos Gerais de Campinas",
@@ -241,16 +231,6 @@
     },
     {
         "titulo": "[PCI] FAJ - Fundação Adib Jatene",
-        "link": "https://www.pciconcursos.com.br/noticias/fundacao-adib-jatene-sp-abre-selecao-com-salarios-de-ate-7000-na-enfermagem",
-        "resumo": "FAJ - Fundação Adib Jatene SP 5 vagas até R$ 7.000,00Técnico de Enfermagem, EnfermeiroTécnico / Superior 30/11/2026",
-        "salario_texto": "R$ 7.000,00",
-        "salario_numero": 7000.0,
-        "uf": "SP",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
-        "titulo": "[PCI] FAJ - Fundação Adib Jatene",
         "link": "https://www.pciconcursos.com.br/noticias/fundacao-adib-jatene-sp-abre-processo-seletivo-com-remuneracao-de-7000",
         "resumo": "FAJ - Fundação Adib Jatene SP 1 vaga até R$ 7.000,00Analista Financeiro JúniorSuperior 07/12/2026",
         "salario_texto": "R$ 7.000,00",
@@ -268,6 +248,16 @@
         "uf": "SP",
         "data_limite": "2026-12-08",
         "data_texto": "08/12/2026"
+    },
+    {
+        "titulo": "[PCI] FCM - Faculdade de Ciências Médicas",
+        "link": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-medico-da-familia-e-comunidade-na-fcm-unicamp",
+        "resumo": "FCM - Faculdade de Ciências Médicas SP 1 vaga até R$ 7.544,48MédicoSuperior 16/12/2026",
+        "salario_texto": "R$ 7.544,48",
+        "salario_numero": 7544.48,
+        "uf": "SP",
+        "data_limite": "2026-12-16",
+        "data_texto": "16/12/2026"
     },
     {
         "titulo": "[PCI] FSA - Fundação Santo André",
@@ -300,26 +290,6 @@
         "data_texto": "28/12/2026"
     },
     {
-        "titulo": "[PCI] Fundhas - Fundação Hélio Augusto de Souza",
-        "link": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-para-niveis-medio-tecnico-e-superior",
-        "resumo": "Fundhas - Fundação Hélio Augusto de Souza SP 20 vagas até R$ 5.007,08Educador(a) Social, Orientador(a), Professor(a)Médio / Técnico / Superior 28/12/2026",
-        "salario_texto": "R$ 5.007,08",
-        "salario_numero": 5007.08,
-        "uf": "SP",
-        "data_limite": "2026-12-28",
-        "data_texto": "28/12/2026"
-    },
-    {
-        "titulo": "[PCI] Fundhas - Fundação Hélio Augusto de Souza",
-        "link": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-publico-com-20-vagas-e-cadastro-reserva-em-diversas-areas-de-atuacao",
-        "resumo": "Fundhas - Fundação Hélio Augusto de Souza SP 20 vagas até R$ 5.007,08Educador(a) Social, Orientador(a), Professor(a)Médio / Técnico / Superior 28/12/2026",
-        "salario_texto": "R$ 5.007,08",
-        "salario_numero": 5007.08,
-        "uf": "SP",
-        "data_limite": "2026-12-28",
-        "data_texto": "28/12/2026"
-    },
-    {
         "titulo": "[PCI] HFASP - Hospital de Força Aérea de São Paulo",
         "link": "https://www.pciconcursos.com.br/noticias/hfasp-sp-abre-selecao-para-residencia-multiprofissional",
         "resumo": "HFASP - Hospital de Força Aérea de São Paulo SP 12 vagas até R$ 4.106,09Vários CargosSuperior 04/01/2027",
@@ -328,16 +298,6 @@
         "uf": "SP",
         "data_limite": "2027-01-04",
         "data_texto": "04/01/2027"
-    },
-    {
-        "titulo": "[PCI] IBFC - Instituto Brasileiro de Formação e Capacitação",
-        "link": "https://www.pciconcursos.com.br/noticias/ibfc-sp-abre-selecao-para-curso-gratuito-de-capacitacao-profissional-em-taboao-da-serra",
-        "resumo": "IBFC - Instituto Brasileiro de Formação e Capacitação SP 40 vagasVários CargosNão informada 01/12/2026",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
-        "uf": "SP",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
     },
     {
         "titulo": "[PCI] IFSP - Instituto Federal de Educação, Ciência e Tecnologia de São Paulo",
@@ -398,6 +358,16 @@
         "uf": "SP",
         "data_limite": "2027-01-01",
         "data_texto": "01/01/2027"
+    },
+    {
+        "titulo": "[PCI] Prefeitura da Estância Turística de Eldorado",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-eldorado-sp-abre-concurso-com-salario-de-15844-para-pediatra",
+        "resumo": "Prefeitura da Estância Turística de Eldorado SP 1 vaga até R$ 15.844,24MédicoSuperior 10/12/2026",
+        "salario_texto": "R$ 15.844,24",
+        "salario_numero": 15844.24,
+        "uf": "SP",
+        "data_limite": "2026-12-10",
+        "data_texto": "10/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura da Estância Turística de Itu",
@@ -470,6 +440,16 @@
         "data_texto": "13/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Alumínio",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+        "resumo": "Prefeitura de Alumínio SP Vagas até R$ 7.285,25Vários CargosFundamental / Médio / Técnico / Superior 05/01/2027",
+        "salario_texto": "R$ 7.285,25",
+        "salario_numero": 7285.25,
+        "uf": "SP",
+        "data_limite": "2027-01-05",
+        "data_texto": "05/01/2027"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Ariranha",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ariranha-sp-abre-120-vagas-para-auxiliar-de-servicos-gerais",
         "resumo": "Prefeitura de Ariranha SP 120 vagasAuxiliar de Serviços GeraisFundamental 04/12/2026",
@@ -498,16 +478,6 @@
         "uf": "SP",
         "data_limite": "2026-12-03",
         "data_texto": "03/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Bofete",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bofete-sp-abre-concurso-publico-com-vagas-em-diversas-areas-de-atuacao",
-        "resumo": "Prefeitura de Bofete SP 8 vagas até R$ 3.820,32Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 3.820,32",
-        "salario_numero": 3820.32,
-        "uf": "SP",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Campos do Jordão",
@@ -555,6 +525,16 @@
         "resumo": "Prefeitura de Cedral SP 5 vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Controle de EndemiasEnsino Médio 04/12/2026 a03/01/2027",
         "salario_texto": "R$ 3.242,00",
         "salario_numero": 3242.0,
+        "uf": "SP",
+        "data_limite": "2026-12-04",
+        "data_texto": "04/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Cedral",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cedral-sp-abre-concurso-publico-com-salarios-de-ate-4271",
+        "resumo": "Prefeitura de Cedral SP 5 vagas até R$ 4.271,87Vários CargosMédio / Superior 04/12/2026 a03/01/2027",
+        "salario_texto": "R$ 4.271,87",
+        "salario_numero": 4271.87,
         "uf": "SP",
         "data_limite": "2026-12-04",
         "data_texto": "04/12/2026"
@@ -660,16 +640,6 @@
         "data_texto": "08/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Guaraci",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaraci-sp-abre-processo-seletivo-para-cadastro-de-reserva",
-        "resumo": "Prefeitura de Guaraci SP Cadastro de reserva até R$ 3.855,00Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 3.855,00",
-        "salario_numero": 3855.0,
-        "uf": "SP",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Guariba",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guariba-sp-abre-processo-seletivo-para-profissionais-de-nivel-superior-na-educacao",
         "resumo": "Prefeitura de Guariba SP Vagas até R$ 6.248,50Vários CargosSuperior 08/12/2026",
@@ -688,6 +658,16 @@
         "uf": "SP",
         "data_limite": "2026-12-20",
         "data_texto": "20/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Igaraçu do Tietê",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-igaracu-do-tiete-sp-abre-concurso-com-10-vagas-e-cadastro-reserva",
+        "resumo": "Prefeitura de Igaraçu do Tietê SP 10 vagas até R$ 2.067,33Vários CargosMédio / Superior 10/12/2026",
+        "salario_texto": "R$ 2.067,33",
+        "salario_numero": 2067.33,
+        "uf": "SP",
+        "data_limite": "2026-12-10",
+        "data_texto": "10/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Inúbia Paulista",
@@ -730,6 +710,16 @@
         "data_texto": "27/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Jaboticabal",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaboticabal-sp-abre-concurso-com-14-vagas-e-salarios-de-ate-8513",
+        "resumo": "Prefeitura de Jaboticabal SP 14 vagas até R$ 8.513,17Gestor Pedagógico de Unidade Escolar, Supervisor de EnsinoSuperior 07/01/2027",
+        "salario_texto": "R$ 8.513,17",
+        "salario_numero": 8513.17,
+        "uf": "SP",
+        "data_limite": "2027-01-07",
+        "data_texto": "07/01/2027"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Jumirim",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jumirim-sp-abre-concurso-publico-para-motorista-plantonista",
         "resumo": "Prefeitura de Jumirim SP 1 vaga até R$ 2.523,65Motorista PlantonistaFundamental 02/12/2026",
@@ -740,14 +730,14 @@
         "data_texto": "02/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Louveira",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-louveira-sp-abre-concursos-com-vagas-imediatas-e-cadastro-de-reserva",
-        "resumo": "Prefeitura de Louveira SP 19 vagas até R$ 8.738,00Vários CargosFundamental / Médio / Superior 16/11/2026",
-        "salario_texto": "R$ 8.738,00",
-        "salario_numero": 8738.0,
+        "titulo": "[PCI] Prefeitura de Leme",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leme-sp-abre-concurso-publico-com-salarios-de-ate-13359",
+        "resumo": "Prefeitura de Leme SP 29 vagas até R$ 13.359,44Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
+        "salario_texto": "R$ 13.359,44",
+        "salario_numero": 13359.44,
         "uf": "SP",
-        "data_limite": "2026-11-16",
-        "data_texto": "16/11/2026"
+        "data_limite": "2026-11-30",
+        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Lutécia",
@@ -770,14 +760,14 @@
         "data_texto": "10/01/2027"
     },
     {
-        "titulo": "[PCI] Prefeitura de Monte Mor",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-mor-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
-        "resumo": "Prefeitura de Monte Mor SP Cadastro de reserva até R$ 1.806,40Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 1.806,40",
-        "salario_numero": 1806.4,
+        "titulo": "[PCI] Prefeitura de Natividade da Serra",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-natividade-da-serra-sp-abre-processo-seletivo-com-16-vagas-na-educacao",
+        "resumo": "Prefeitura de Natividade da Serra SP 16 vagas até R$ 1.721,16Professor PEB I, Professor PEB II, Auxiliar de ClasseMédio / Superior 04/12/2026",
+        "salario_texto": "R$ 1.721,16",
+        "salario_numero": 1721.16,
         "uf": "SP",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "data_limite": "2026-12-04",
+        "data_texto": "04/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Nova Odessa",
@@ -790,14 +780,14 @@
         "data_texto": "07/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Ouroeste",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouroeste-sp-abre-selecao-para-agentes-coletores-de-lixo-e-professores",
-        "resumo": "Prefeitura de Ouroeste SP 6 vagas até R$ 1.980,00Vários CargosFundamental / Superior 01/12/2026",
-        "salario_texto": "R$ 1.980,00",
-        "salario_numero": 1980.0,
+        "titulo": "[PCI] Prefeitura de Novo Horizonte",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-horizonte-sp-abre-selecao-para-professores-e-tecnico-agricola",
+        "resumo": "Prefeitura de Novo Horizonte SP Vagas até R$ 3.931,37Vários CargosMédio / Técnico / Superior 09/12/2026",
+        "salario_texto": "R$ 3.931,37",
+        "salario_numero": 3931.37,
         "uf": "SP",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
+        "data_limite": "2026-12-09",
+        "data_texto": "09/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Patrocínio Paulista",
@@ -808,6 +798,16 @@
         "uf": "SP",
         "data_limite": "2026-12-09",
         "data_texto": "09/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Piacatu",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piacatu-sp-abre-concurso-publico-com-vagas-em-todos-os-niveis-de-escolaridade",
+        "resumo": "Prefeitura de Piacatu SP 2 vagas até R$ 4.419,35Vários CargosFundamental / Médio / Técnico / Superior 29/12/2026",
+        "salario_texto": "R$ 4.419,35",
+        "salario_numero": 4419.35,
+        "uf": "SP",
+        "data_limite": "2026-12-29",
+        "data_texto": "29/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Pilar do Sul",
@@ -830,14 +830,14 @@
         "data_texto": "28/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Pontal",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pontal-sp-abre-processo-seletivo-para-professores-e-psicopedagogos",
-        "resumo": "Prefeitura de Pontal SP Cadastro Reserva até R$ 21,59 por hora-aulaProfessor de Educação Básica I, Professor de Educação Básica II, PsicopedagogoSuperior 30/11/2026",
-        "salario_texto": "R$ 21,59",
-        "salario_numero": 21.59,
+        "titulo": "[PCI] Prefeitura de Piracaia",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piracaia-sp-abre-processo-seletivo-com-salarios-de-ate-4817",
+        "resumo": "Prefeitura de Piracaia SP Cadastro reserva até R$ 4.817,02Vários CargosMédio / Superior 11/12/2026",
+        "salario_texto": "R$ 4.817,02",
+        "salario_numero": 4817.02,
         "uf": "SP",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "data_limite": "2026-12-11",
+        "data_texto": "11/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Presidente Venceslau",
@@ -878,16 +878,6 @@
         "uf": "SP",
         "data_limite": "2026-12-04",
         "data_texto": "04/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Sales",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sales-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
-        "resumo": "Prefeitura de Sales SP Cadastro de reserva até R$ 1.573,78Vários CargosFundamental / Médio / Superior 01/12/2026",
-        "salario_texto": "R$ 1.573,78",
-        "salario_numero": 1573.78,
-        "uf": "SP",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Sandovalina",
@@ -1020,6 +1010,16 @@
         "data_texto": "15/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Vera Cruz",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-23-vagas-e-cadastro-reserva",
+        "resumo": "Prefeitura de Vera Cruz SP 23 vagas até R$ 4.510,80Vários CargosFundamental / Médio / Superior 03/01/2027",
+        "salario_texto": "R$ 4.510,80",
+        "salario_numero": 4510.8,
+        "uf": "SP",
+        "data_limite": "2027-01-03",
+        "data_texto": "03/01/2027"
+    },
+    {
         "titulo": "[PCI] Prefeitura do Município de Cajobi",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cajobi-sp-abre-concurso-publico-e-processo-seletivo-para-diversos-niveis",
         "resumo": "Prefeitura do Município de Cajobi SP 35 vagas até R$ 2.242,90Vários CargosFundamental / Médio / Superior 07/12/2026",
@@ -1122,22 +1122,22 @@
     {
         "titulo": "[PCI] UNITAU - Universidade de Taubaté",
         "link": "https://www.pciconcursos.com.br/noticias/unitau-sp-abre-concursos-publicos-com-vagas-em-taubate-e-caraguatatuba",
-        "resumo": "UNITAU - Universidade de Taubaté SP 4 vagas até R$ 4.872,29Vários CargosFundamental / Médio / Técnico / Superior 01 a21/12/2026",
+        "resumo": "UNITAU - Universidade de Taubaté SP 4 vagas até R$ 4.872,29Vários CargosFundamental / Médio / Técnico / Superior 21/12/2026",
         "salario_texto": "R$ 4.872,29",
         "salario_numero": 4872.29,
         "uf": "SP",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-21",
+        "data_texto": "21/12/2026"
     },
     {
         "titulo": "[PCI] URBAM - Urbanizadora Municipal S.A.",
         "link": "https://www.pciconcursos.com.br/noticias/urbam-de-sao-jose-dos-campos-sp-reabre-inscricoes-para-novos-concursos-publicos",
-        "resumo": "URBAM - Urbanizadora Municipal S.A. SP 10 vagas até R$ 4.488,80Vários CargosFundamental / Médio / Superior 01 a14/12/2026",
+        "resumo": "URBAM - Urbanizadora Municipal S.A. SP 10 vagas até R$ 4.488,80Vários CargosFundamental / Médio / Superior 14/12/2026",
         "salario_texto": "R$ 4.488,80",
         "salario_numero": 4488.8,
         "uf": "SP",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-14",
+        "data_texto": "14/12/2026"
     },
     {
         "titulo": "[PCI] USCS - Universidade Municipal de São Caetano do Sul, HFASP e Barueri",
@@ -1152,32 +1152,12 @@
     {
         "titulo": "[PCI] USP - Universidade de São Paulo",
         "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-10-novos-concursos-publicos-para-diversos-cargos",
-        "resumo": "USP - Universidade de São Paulo SP 10 vagas até R$ 11.778,84Vários CargosMédio / Superior 01/12/2026 a07/01/2027",
+        "resumo": "USP - Universidade de São Paulo SP 10 vagas até R$ 11.778,84Vários CargosMédio / Superior 07/01/2027",
         "salario_texto": "R$ 11.778,84",
         "salario_numero": 11778.84,
         "uf": "SP",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de São Gonçalo",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal",
-        "resumo": "Prefeitura de São Gonçalo RJ 101 vagas até R$ 4.535,54Guarda Municipal Nível II, Guarda Municipal Nível IIIMédio / Superior Prorrogado até15/12/2026",
-        "salario_texto": "R$ 4.535,54",
-        "salario_numero": 4535.54,
-        "uf": "RJ",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[PCI] Cefet/RJ - Centro Federal de Educação Tecnológica Celso Suckow da Fonseca",
-        "link": "https://www.pciconcursos.com.br/noticias/cefet-rj-rj-abre-processo-seletivo-com-310-vagas-para-cursos-tecnicos-subsequentes",
-        "resumo": "Cefet/RJ - Centro Federal de Educação Tecnológica Celso Suckow da Fonseca RJ 310 vagasVários CargosNão informada 30/11/2026",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
-        "uf": "RJ",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "data_limite": "2027-01-07",
+        "data_texto": "07/01/2027"
     },
     {
         "titulo": "[PCI] CMTC - Companhia Municipal de Transportes Coletivos",
@@ -1188,6 +1168,16 @@
         "uf": "RJ",
         "data_limite": "2026-12-05",
         "data_texto": "05/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de São Gonçalo",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal",
+        "resumo": "Prefeitura de São Gonçalo RJ 101 vagas até R$ 4.535,54Guarda Municipal Nível II, Guarda Municipal Nível IIIMédio / Superior Prorrogado até15/12/2026",
+        "salario_texto": "R$ 4.535,54",
+        "salario_numero": 4535.54,
+        "uf": "RJ",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] CRP/05 - Conselho Regional de Psicologia da 5ª Região",
@@ -1380,6 +1370,16 @@
         "data_texto": "11/01/2026"
     },
     {
+        "titulo": "[PCI] Câmara de Itamonte",
+        "link": "https://www.pciconcursos.com.br/noticias/camara-de-itamonte-mg-abre-concurso-publico-para-cargos-de-niveis-fundamental-medio-e-superior",
+        "resumo": "Câmara de Itamonte MG 5 vagas até R$ 4.000,00Vários CargosFundamental / Médio / Superior 03/02 a04/03/2027",
+        "salario_texto": "R$ 4.000,00",
+        "salario_numero": 4000.0,
+        "uf": "MG",
+        "data_limite": "2026-02-03",
+        "data_texto": "03/02/2026"
+    },
+    {
         "titulo": "[PCI] Câmara de Jacutinga",
         "link": "https://www.pciconcursos.com.br/noticias/camara-de-jacutinga-mg-abre-concurso-publico-com-salarios-de-ate-8054",
         "resumo": "Câmara de Jacutinga MG 4 vagas até R$ 8.054,31Auxiliar de Serviços Gerais, Auxiliar de Secretaria, Contador GeralFundamental / Médio / Técnico / Superior 28/12/2026 a04/02/2027",
@@ -1461,13 +1461,13 @@
     },
     {
         "titulo": "[PCI] Câmara de Serranos",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-serranos-mg-abre-vagas-para-agente-administrativo-auxiliar-tecnico-legislativo-e-contador",
-        "resumo": "Câmara de Serranos MG 3 vagas até R$ 3.280,60Agente Administrativo, Auxiliar Técnico Legislativo, ContadorMédio / Superior 01/12/2026 a04/01/2027",
+        "link": "https://www.pciconcursos.com.br/noticias/camara-de-serranos-mg-abre-concurso-publico-para-niveis-medio-e-superior",
+        "resumo": "Câmara de Serranos MG 3 vagas até R$ 3.280,60Agente Administrativo, Auxiliar Técnico Legislativo, ContadorMédio / Superior 04/01/2027",
         "salario_texto": "R$ 3.280,60",
         "salario_numero": 3280.6,
         "uf": "MG",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
+        "data_limite": "2027-01-04",
+        "data_texto": "04/01/2027"
     },
     {
         "titulo": "[PCI] Câmara de Tupaciguara",
@@ -1478,16 +1478,6 @@
         "uf": "MG",
         "data_limite": "2026-12-07",
         "data_texto": "07/12/2026"
-    },
-    {
-        "titulo": "[PCI] Câmara de Unaí",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-unai-mg-abre-concurso-publico-com-remuneracao-de-9193",
-        "resumo": "Câmara de Unaí MG 2 vagas até R$ 9.193,89Analista de Atividades da SecretariaSuperior 01/12/2026",
-        "salario_texto": "R$ 9.193,89",
-        "salario_numero": 9193.89,
-        "uf": "MG",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
     },
     {
         "titulo": "[PCI] CISPAR - Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Alto Paranaíba",
@@ -1512,12 +1502,12 @@
     {
         "titulo": "[PCI] Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
         "link": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-processo-seletivo-para-biomedicos-farmaceuticos-e-fonoaudiologos",
-        "resumo": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais MG 10 vagas até R$ 6.145,37Biomédico, Farmacêutico, FonoaudiólogoSuperior 01 a09/12/2026",
+        "resumo": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais MG 10 vagas até R$ 6.145,37Biomédico, Farmacêutico, FonoaudiólogoSuperior 09/12/2026",
         "salario_texto": "R$ 6.145,37",
         "salario_numero": 6145.37,
         "uf": "MG",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-09",
+        "data_texto": "09/12/2026"
     },
     {
         "titulo": "[PCI] Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
@@ -1538,16 +1528,6 @@
         "uf": "MG",
         "data_limite": "2026-12-09",
         "data_texto": "09/12/2026"
-    },
-    {
-        "titulo": "[PCI] HOB - Hospital Metropolitano Odilon Behrens",
-        "link": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecoes-para-tecnico-em-nutricao-e-agente-executivo-governamental",
-        "resumo": "HOB - Hospital Metropolitano Odilon Behrens MG Vagas até R$ 2.608,39Técnico em Nutrição e Dietética, Agente Executivo GovernamentalTécnico / Superior 30/11/2026",
-        "salario_texto": "R$ 2.608,39",
-        "salario_numero": 2608.39,
-        "uf": "MG",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] HOB - Hospital Metropolitano Odilon Behrens",
@@ -1600,14 +1580,14 @@
         "data_texto": "02/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Araújos",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araujos-mg-abre-processos-seletivos-com-salarios-de-ate-13865",
-        "resumo": "Prefeitura de Araújos MG Vagas até R$ 13.865,67Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 13.865,67",
-        "salario_numero": 13865.67,
+        "titulo": "[PCI] Prefeitura de Candeias",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-candeias-mg-abre-processo-seletivo-com-15-vagas-para-a-educacao",
+        "resumo": "Prefeitura de Candeias MG 15 vagas até R$ 1.940,44Profissional de Apoio EscolarEnsino Médio 02/12/2026",
+        "salario_texto": "R$ 1.940,44",
+        "salario_numero": 1940.44,
         "uf": "MG",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "data_limite": "2026-12-02",
+        "data_texto": "02/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Carmo da Cachoeira",
@@ -1640,6 +1620,16 @@
         "data_texto": "14/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Cláudio",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil",
+        "resumo": "Prefeitura de Cláudio MG 99 vagas até R$ 20.743,06Vários CargosFundamental / Médio / Técnico / Superior 01/02 a02/03/2027",
+        "salario_texto": "R$ 20.743,06",
+        "salario_numero": 20743.06,
+        "uf": "MG",
+        "data_limite": "2026-02-01",
+        "data_texto": "01/02/2026"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Confins",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-confins-mg-abre-processo-seletivo-para-a-secretaria-de-educacao",
         "resumo": "Prefeitura de Confins MG 171 vagas até R$ 3.812,56Vários CargosFundamental / Médio / Superior 03/12/2026",
@@ -1658,16 +1648,6 @@
         "uf": "MG",
         "data_limite": "2026-01-25",
         "data_texto": "25/01/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Curvelo",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curvelo-mg-abre-processo-seletivo-para-o-cargo-de-lacador-manejador-de-animais",
-        "resumo": "Prefeitura de Curvelo MG 1 vaga até R$ 2.100,00Laçador/Manejador de Animais de Grande PorteFundamental 30/11/2026",
-        "salario_texto": "R$ 2.100,00",
-        "salario_numero": 2100.0,
-        "uf": "MG",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Delfim Moreira",
@@ -1712,12 +1692,12 @@
     {
         "titulo": "[PCI] Prefeitura de Itueta",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itueta-mg-abre-processo-seletivo-para-cadastro-reserva-na-saude",
-        "resumo": "Prefeitura de Itueta MG Vagas até R$ 16.173,21Vários CargosFundamental / Médio / Técnico / Superior 02 a03/12/2026",
+        "resumo": "Prefeitura de Itueta MG Vagas até R$ 16.173,21Vários CargosFundamental / Médio / Técnico / Superior 03/12/2026",
         "salario_texto": "R$ 16.173,21",
         "salario_numero": 16173.21,
         "uf": "MG",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-03",
+        "data_texto": "03/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Japaraíba",
@@ -1790,14 +1770,34 @@
         "data_texto": "10/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Montes Claros",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-montes-claros-mg-abre-processo-seletivo-com-123-vagas-na-saude",
-        "resumo": "Prefeitura de Montes Claros MG 104 vagas até R$ 5.551,46Vários CargosMédio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 5.551,46",
-        "salario_numero": 5551.46,
+        "titulo": "[PCI] Prefeitura de Monte Belo",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-belo-mg-abre-processo-seletivo-para-o-setor-da-educacao-com-salarios-de-2048",
+        "resumo": "Prefeitura de Monte Belo MG Cadastro reserva até R$ 2.048,19Agente de Desenvolvimento da Educação BásicaEnsino Médio 11/12/2026",
+        "salario_texto": "R$ 2.048,19",
+        "salario_numero": 2048.19,
         "uf": "MG",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "data_limite": "2026-12-11",
+        "data_texto": "11/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Monte Belo",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-belo-mg-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+        "resumo": "Prefeitura de Monte Belo MG Vagas até R$ 1.756,06Auxiliar de Serviços GeraisFundamental 16/12/2026",
+        "salario_texto": "R$ 1.756,06",
+        "salario_numero": 1756.06,
+        "uf": "MG",
+        "data_limite": "2026-12-16",
+        "data_texto": "16/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Monte Belo",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-belo-mg-abre-processo-seletivo-para-cadastro-reserva-no-setor-administrativo",
+        "resumo": "Prefeitura de Monte Belo MG Vagas até R$ 2.228,98Agente AdministrativoEnsino Médio 10/12/2026",
+        "salario_texto": "R$ 2.228,98",
+        "salario_numero": 2228.98,
+        "uf": "MG",
+        "data_limite": "2026-12-10",
+        "data_texto": "10/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Munhoz",
@@ -1851,13 +1851,23 @@
     },
     {
         "titulo": "[PCI] Prefeitura de Piedade do Rio Grande",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piedade-do-rio-grande-mg-abre-selecao-para-agentes-de-saude-e-endemias",
-        "resumo": "Prefeitura de Piedade do Rio Grande MG 6 vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio 27/01 a10/02/2027",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piedade-do-rio-grande-mg-abre-selecao-com-salarios-de-3242-para-agentes-de-saude-e-endemias",
+        "resumo": "Prefeitura de Piedade do Rio Grande MG 5 vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio Prorrogado de27/01 a25/02/2027",
         "salario_texto": "R$ 3.242,00",
         "salario_numero": 3242.0,
         "uf": "MG",
-        "data_limite": "2026-01-27",
-        "data_texto": "27/01/2026"
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Piedade do Rio Grande",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piedade-do-rio-grande-mg-abre-selecao-para-3-vagas-de-diretor-escolar",
+        "resumo": "Prefeitura de Piedade do Rio Grande MG 3 vagasDiretor EscolarSuperior 07 a11/12/2026",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "MG",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] Prefeitura de Pirapora",
@@ -1902,12 +1912,12 @@
     {
         "titulo": "[PCI] Prefeitura de Salto da Divisa",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-salto-da-divisa-mg-abre-selecao-para-agentes-de-saude-e-de-endemias",
-        "resumo": "Prefeitura de Salto da Divisa MG 21 vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio 01/12/2026 a04/01/2027",
+        "resumo": "Prefeitura de Salto da Divisa MG 21 vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio 04/01/2027",
         "salario_texto": "R$ 3.242,00",
         "salario_numero": 3242.0,
         "uf": "MG",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
+        "data_limite": "2027-01-04",
+        "data_texto": "04/01/2027"
     },
     {
         "titulo": "[PCI] Prefeitura de Santa Rita de Jacutinga",
@@ -1932,12 +1942,12 @@
     {
         "titulo": "[PCI] Prefeitura de Santo Antônio do Itambé",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-itambe-mg-abre-processo-seletivo-para-diversos-niveis",
-        "resumo": "Prefeitura de Santo Antônio do Itambé MG 3 vagas até R$ 5.857,66Vários CargosFundamental / Médio / Técnico / Superior 02 a14/12/2026",
+        "resumo": "Prefeitura de Santo Antônio do Itambé MG 3 vagas até R$ 5.857,66Vários CargosFundamental / Médio / Técnico / Superior 14/12/2026",
         "salario_texto": "R$ 5.857,66",
         "salario_numero": 5857.66,
         "uf": "MG",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-14",
+        "data_texto": "14/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de São José do Divino",
@@ -2020,6 +2030,16 @@
         "data_texto": "30/12/2026"
     },
     {
+        "titulo": "[PCI] Secretaria Municipal de Cultura e Comunicação Institucional",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-para-de-minas-mg-abre-selecao-com-17-vagas-e-salarios-de-ate-4636",
+        "resumo": "Secretaria Municipal de Cultura e Comunicação Institucional MG 17 vagas até R$ 4.636,96Vários CargosFundamental / Médio / Técnico / Superior 04/12/2026",
+        "salario_texto": "R$ 4.636,96",
+        "salario_numero": 4636.96,
+        "uf": "MG",
+        "data_limite": "2026-12-04",
+        "data_texto": "04/12/2026"
+    },
+    {
         "titulo": "[PCI] Secretaria Municipal de Educação de Campo Belo",
         "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-campo-belo-mg-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-2027",
         "resumo": "Secretaria Municipal de Educação de Campo Belo MG Cadastro reservaVários CargosFundamental / Médio / Superior 04/12/2026",
@@ -2032,12 +2052,12 @@
     {
         "titulo": "[PCI] SEMEC - Secretaria Municipal de Educação",
         "link": "https://www.pciconcursos.com.br/noticias/semec-de-nova-serrana-mg-abre-processo-seletivo-para-diversos-cargos-na-educacao",
-        "resumo": "SEMEC - Secretaria Municipal de Educação MG Vagas até R$ 4.527,55Vários CargosFundamental / Médio / Técnico / Superior 01 a07/12/2026",
+        "resumo": "SEMEC - Secretaria Municipal de Educação MG Vagas até R$ 4.527,55Vários CargosFundamental / Médio / Técnico / Superior 07/12/2026",
         "salario_texto": "R$ 4.527,55",
         "salario_numero": 4527.55,
         "uf": "MG",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-07",
+        "data_texto": "07/12/2026"
     },
     {
         "titulo": "[PCI] SEMSA - Secretaria Municipal de Saúde de Nova Lima",
@@ -2052,9 +2072,19 @@
     {
         "titulo": "[PCI] Semusa - Secretaria Municipal de Saúde de Divinópolis",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinopolis-mg-abre-selecao-para-tecnico-de-enfermagem",
-        "resumo": "Semusa - Secretaria Municipal de Saúde de Divinópolis MG Vagas até R$ 2.115,05Técnico de EnfermagemMédio / Técnico 01 a10/12/2026",
+        "resumo": "Semusa - Secretaria Municipal de Saúde de Divinópolis MG Vagas até R$ 2.115,05Técnico de EnfermagemMédio / Técnico 10/12/2026",
         "salario_texto": "R$ 2.115,05",
         "salario_numero": 2115.05,
+        "uf": "MG",
+        "data_limite": "2026-12-10",
+        "data_texto": "10/12/2026"
+    },
+    {
+        "titulo": "[PCI] SMED - Secretaria Municipal de Educação de Ribeirão das Neves",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ribeirao-das-neves-mg-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-4-4-mil",
+        "resumo": "SMED - Secretaria Municipal de Educação de Ribeirão das Neves MG Vagas até R$ 4.417,58Vários CargosMédio / Superior 04 a13/12/2026",
+        "salario_texto": "R$ 4.417,58",
+        "salario_numero": 4417.58,
         "uf": "MG",
         "data_limite": null,
         "data_texto": null
@@ -2180,16 +2210,6 @@
         "data_texto": "14/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Anchieta",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-processo-seletivo-com-34-vagas-para-guarda-vidas",
-        "resumo": "Prefeitura de Anchieta ES 34 vagas até R$ 1.806,16Guarda-vidasEnsino Médio 30/11/2026",
-        "salario_texto": "R$ 1.806,16",
-        "salario_numero": 1806.16,
-        "uf": "ES",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Muqui",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-muqui-es-abre-concurso-publico-com-diversas-vagas",
         "resumo": "Prefeitura de Muqui ES 157 vagas até R$ 4.554,00Vários CargosFundamental / Médio / Técnico / Superior 08/12/2026",
@@ -2230,6 +2250,16 @@
         "data_texto": null
     },
     {
+        "titulo": "[PCI] SEMSA - Secretaria Municipal de Saúde",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarapari-es-abre-selecao-para-medicos-com-ganhos-que-superam-7-5-mil",
+        "resumo": "SEMSA - Secretaria Municipal de Saúde ES 30 vagas até R$ 7.595,19MédicoSuperior 14 a16/12/2026",
+        "salario_texto": "R$ 7.595,19",
+        "salario_numero": 7595.19,
+        "uf": "ES",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] TCEES - Tribunal de Contas do Estado do Espírito Santo",
         "link": "https://www.pciconcursos.com.br/noticias/tce-es-abre-processo-seletivo-com-vagas-na-area-de-tecnologia",
         "resumo": "TCEES - Tribunal de Contas do Estado do Espírito Santo ES 16 vagas até R$ 17.645,21Técnico de Nível SuperiorSuperior 18/12/2026",
@@ -2238,6 +2268,16 @@
         "uf": "ES",
         "data_limite": "2026-12-18",
         "data_texto": "18/12/2026"
+    },
+    {
+        "titulo": "[PCI] Câmara de Paranaguá",
+        "link": "https://www.pciconcursos.com.br/noticias/camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas",
+        "resumo": "Câmara de Paranaguá PR 20 vagas até R$ 10.055,18Vários CargosMédio / Técnico / Superior 06/12/2026 a06/01/2027",
+        "salario_texto": "R$ 10.055,18",
+        "salario_numero": 10055.18,
+        "uf": "PR",
+        "data_limite": "2026-12-06",
+        "data_texto": "06/12/2026"
     },
     {
         "titulo": "[PCI] Câmara de Pinhão",
@@ -2281,7 +2321,7 @@
     },
     {
         "titulo": "[PCI] Prefeitura de Bandeirantes",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bandeirantes-pr-abre-selecao-com-29-vagas-para-motorista-e-vigia",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bandeirantes-pr-abre-processo-seletivo-com-29-vagas-de-niveis-fundamental-e-medio",
         "resumo": "Prefeitura de Bandeirantes PR 29 vagas até R$ 2.250,92Motorista, VigiaFundamental / Médio 02/12/2026",
         "salario_texto": "R$ 2.250,92",
         "salario_numero": 2250.92,
@@ -2382,12 +2422,12 @@
     {
         "titulo": "[PCI] Prefeitura de São Pedro do Iguaçu",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-do-iguacu-pr-abre-selecao-para-a-casa-lar-nossa-senhora-de-fatima",
-        "resumo": "Prefeitura de São Pedro do Iguaçu PR Vagas até R$ 2.295,27Cuidador(a) Social Residente, Auxiliar de Cuidador(a)Fundamental / Médio 01 a07/12/2026",
+        "resumo": "Prefeitura de São Pedro do Iguaçu PR Vagas até R$ 2.295,27Cuidador(a) Social Residente, Auxiliar de Cuidador(a)Fundamental / Médio 07/12/2026",
         "salario_texto": "R$ 2.295,27",
         "salario_numero": 2295.27,
         "uf": "PR",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-07",
+        "data_texto": "07/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Sengés",
@@ -2438,36 +2478,6 @@
         "uf": "PR",
         "data_limite": "2026-12-17",
         "data_texto": "17/12/2026"
-    },
-    {
-        "titulo": "[PCI] SEED - Secretaria de Estado da Educação",
-        "link": "https://www.pciconcursos.com.br/noticias/seed-pr-abre-processo-seletivo-para-profissionais-da-educacao",
-        "resumo": "SEED - Secretaria de Estado da Educação PR 1000 vagasTradutor e Intérprete de Língua Brasileira de Sinais, Professor Pedagogo IntérpreteMédio / Superior 01/12/2026",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
-        "uf": "PR",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
-    },
-    {
-        "titulo": "[PCI] Unespar - Universidade Estadual do Paraná",
-        "link": "https://www.pciconcursos.com.br/noticias/unespar-pr-abre-processo-seletivo-para-agente-universitario-profissional",
-        "resumo": "Unespar - Universidade Estadual do Paraná PR 13 vagas até R$ 7.997,72Vários CargosSuperior 30/11/2026",
-        "salario_texto": "R$ 7.997,72",
-        "salario_numero": 7997.72,
-        "uf": "PR",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
-        "titulo": "[PCI] UNIOESTE - Universidade Estadual do Oeste do Paraná",
-        "link": "https://www.pciconcursos.com.br/noticias/unioeste-pr-abre-processo-seletivo-para-agentes-universitarios-no-huop",
-        "resumo": "UNIOESTE - Universidade Estadual do Oeste do Paraná PR 15 vagas até R$ 7.997,72Vários CargosMédio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 7.997,72",
-        "salario_numero": 7997.72,
-        "uf": "PR",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Câmara de Boa Vista do Incra",
@@ -2590,6 +2600,16 @@
         "data_texto": "04/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Campinas do Sul",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campinas-do-sul-rs-abre-concurso-com-44-vagas-e-cadastro-reserva",
+        "resumo": "Prefeitura de Campinas do Sul RS 44 vagas até R$ 5.608,70Vários CargosFundamental / Médio / Técnico / Superior 14/12/2026",
+        "salario_texto": "R$ 5.608,70",
+        "salario_numero": 5608.7,
+        "uf": "RS",
+        "data_limite": "2026-12-14",
+        "data_texto": "14/12/2026"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Carazinho",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carazinho-rs-abre-selecao-para-cadastro-reserva-com-salarios-de-ate-5417",
         "resumo": "Prefeitura de Carazinho RS Vagas até R$ 5.417,95Vários CargosFundamental / Médio / Superior 09/12/2026",
@@ -2630,14 +2650,14 @@
         "data_texto": null
     },
     {
-        "titulo": "[PCI] Prefeitura de Fagundes Varela",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-fagundes-varela-rs-abre-selecao-para-tecnico-em-enfermagem",
-        "resumo": "Prefeitura de Fagundes Varela RS 1 vaga até R$ 3.525,00Técnico em EnfermagemEnsino Técnico 30/11/2026",
-        "salario_texto": "R$ 3.525,00",
-        "salario_numero": 3525.0,
+        "titulo": "[PCI] Prefeitura de Erechim",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-erechim-rs-abre-selecoes-para-mecanico-e-medico-ginecologista",
+        "resumo": "Prefeitura de Erechim RS 4 vagas até R$ 7.316,89Mecânico, MédicoFundamental / Superior 04/12/2026",
+        "salario_texto": "R$ 7.316,89",
+        "salario_numero": 7316.89,
         "uf": "RS",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "data_limite": "2026-12-04",
+        "data_texto": "04/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Feliz",
@@ -2670,16 +2690,6 @@
         "data_texto": "03/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Guabiju",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guabiju-rs-abre-concurso-publico-com-salarios-de-ate-6483",
-        "resumo": "Prefeitura de Guabiju RS 5 vagas até R$ 6.483,36Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 6.483,36",
-        "salario_numero": 6483.36,
-        "uf": "RS",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Maquiné",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maquine-rs-abre-selecao-para-monitor-escolar",
         "resumo": "Prefeitura de Maquiné RS Cadastro reserva até R$ 1.583,17Monitor EscolarFundamental 04/12/2026",
@@ -2690,14 +2700,24 @@
         "data_texto": "04/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Mato Queimado",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mato-queimado-rs-abre-processos-seletivos-para-diferentes-cargos",
+        "resumo": "Prefeitura de Mato Queimado RS 3 vagas até R$ 3.936,68Monitor de Educação Infantil e Ensino Fundamental, Professor, PsicólogoMédio / Superior 08/12/2026",
+        "salario_texto": "R$ 3.936,68",
+        "salario_numero": 3936.68,
+        "uf": "RS",
+        "data_limite": "2026-12-08",
+        "data_texto": "08/12/2026"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Nova Prata",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-prata-rs-abre-selecao-com-30-vagas-para-servente",
-        "resumo": "Prefeitura de Nova Prata RS 30 vagas até R$ 1.936,49ServenteFundamental 02 a11/12/2026",
+        "resumo": "Prefeitura de Nova Prata RS 30 vagas até R$ 1.936,49ServenteFundamental 11/12/2026",
         "salario_texto": "R$ 1.936,49",
         "salario_numero": 1936.49,
         "uf": "RS",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-11",
+        "data_texto": "11/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Nova Santa Rita",
@@ -2710,34 +2730,24 @@
         "data_texto": "04/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Novo Xingu",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-xingu-rs-abre-concurso-publico-com-salarios-de-ate-8797",
-        "resumo": "Prefeitura de Novo Xingu RS 12 vagas até R$ 8.797,52Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 8.797,52",
-        "salario_numero": 8797.52,
-        "uf": "RS",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Pareci Novo",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pareci-novo-rs-abre-concurso-com-45-vagas-e-salarios-de-ate-12066",
-        "resumo": "Prefeitura de Pareci Novo RS 45 vagas até R$ 12.066,62Vários CargosFundamental / Médio / Superior 02 a22/12/2026",
+        "resumo": "Prefeitura de Pareci Novo RS 45 vagas até R$ 12.066,62Vários CargosFundamental / Médio / Superior 22/12/2026",
         "salario_texto": "R$ 12.066,62",
         "salario_numero": 12066.62,
         "uf": "RS",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-22",
+        "data_texto": "22/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Pareci Novo",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pareci-novo-rs-abre-processo-seletivo-para-agentes-de-saude-e-endemias",
-        "resumo": "Prefeitura de Pareci Novo RS Vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio 02 a22/12/2026",
+        "resumo": "Prefeitura de Pareci Novo RS Vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio 22/12/2026",
         "salario_texto": "R$ 3.242,00",
         "salario_numero": 3242.0,
         "uf": "RS",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-22",
+        "data_texto": "22/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Piratini",
@@ -2791,26 +2801,6 @@
     },
     {
         "titulo": "[PCI] Prefeitura de São José do Inhacorá",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-inhacora-rs-abre-concurso-para-diversos-niveis-de-escolaridade",
-        "resumo": "Prefeitura de São José do Inhacorá RS 22 vagas até R$ 9.885,71Vários CargosFundamental / Médio / Superior Prorrogado até30/11/2026",
-        "salario_texto": "R$ 9.885,71",
-        "salario_numero": 9885.71,
-        "uf": "RS",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[PCI] Prefeitura de São José do Inhacorá",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-agente-de-saude-e-de-endemias",
-        "resumo": "Prefeitura de São José do Inhacorá RS Vagas até R$ 3.265,28Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio Prorrogado até30/11/2026",
-        "salario_texto": "R$ 3.265,28",
-        "salario_numero": 3265.28,
-        "uf": "RS",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[PCI] Prefeitura de São José do Inhacorá",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-cadastro-de-reserva-na-educacao",
         "resumo": "Prefeitura de São José do Inhacorá RS Vagas até R$ 3.498,52Agente Educacional, ProfessorMédio / Superior 07/12/2026",
         "salario_texto": "R$ 3.498,52",
@@ -2818,16 +2808,6 @@
         "uf": "RS",
         "data_limite": "2026-12-07",
         "data_texto": "07/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de São Martinho",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-martinho-rs-abre-processo-seletivo-para-cargo-de-operario",
-        "resumo": "Prefeitura de São Martinho RS Cadastro reserva até R$ 1.508,16OperárioFundamental 30/11/2026",
-        "salario_texto": "R$ 1.508,16",
-        "salario_numero": 1508.16,
-        "uf": "RS",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Sede Nova",
@@ -2920,16 +2900,6 @@
         "data_texto": "09/12/2026"
     },
     {
-        "titulo": "[PCI] Câmara de Vereadores de Santa Terezinha do Progresso",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-santa-terezinha-do-progresso-sc-suspende-concurso-publico",
-        "resumo": "Câmara de Vereadores de Santa Terezinha do Progresso SC 4 vagas até R$ 4.566,00Vários CargosFundamental / Superior Suspenso",
-        "salario_texto": "R$ 4.566,00",
-        "salario_numero": 4566.0,
-        "uf": "SC",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[PCI] CAU - Conselho de Arquitetura e Urbanismo de Santa Catarina",
         "link": "https://www.pciconcursos.com.br/noticias/cau-sc-abre-concurso-publico-para-cadastro-de-reserva-em-florianopolis",
         "resumo": "CAU - Conselho de Arquitetura e Urbanismo de Santa Catarina SC Vagas até R$ 12.383,88Vários CargosMédio / Superior 09/12/2026",
@@ -2960,6 +2930,16 @@
         "data_texto": "07/12/2026"
     },
     {
+        "titulo": "[PCI] FAHECE - Fundação de Apoio ao HEMOSC/CEPON",
+        "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-processos-seletivos-para-blumenau-e-balneario-camboriu",
+        "resumo": "FAHECE - Fundação de Apoio ao HEMOSC/CEPON SC 1 vaga até R$ 2.488,46Técnico em Enfermagem I, Médico(a) Regulador(a) das UrgênciasTécnico / Superior 03/12/2026",
+        "salario_texto": "R$ 2.488,46",
+        "salario_numero": 2488.46,
+        "uf": "SC",
+        "data_limite": "2026-12-03",
+        "data_texto": "03/12/2026"
+    },
+    {
         "titulo": "[PCI] FURB - Fundação Universidade Regional de Blumenau",
         "link": "https://www.pciconcursos.com.br/noticias/furb-sc-abre-processo-seletivo-com-salarios-de-ate-5906",
         "resumo": "FURB - Fundação Universidade Regional de Blumenau SC Cadastro de reserva até R$ 5.906,88Vários CargosMédio / Técnico / Superior 02/12/2026",
@@ -2978,6 +2958,16 @@
         "uf": "SC",
         "data_limite": "2026-12-02",
         "data_texto": "02/12/2026"
+    },
+    {
+        "titulo": "[PCI] HEMOSC - Centro de Hematologia e Hemoterapia de Santa Catarina",
+        "link": "https://www.pciconcursos.com.br/noticias/hemosc-sc-abre-processo-seletivo-para-tecnico-em-enfermagem-em-blumenau",
+        "resumo": "HEMOSC - Centro de Hematologia e Hemoterapia de Santa Catarina SC 1 vaga até R$ 2.488,46Técnico em Enfermagem IEnsino Técnico 03/12/2026",
+        "salario_texto": "R$ 2.488,46",
+        "salario_numero": 2488.46,
+        "uf": "SC",
+        "data_limite": "2026-12-03",
+        "data_texto": "03/12/2026"
     },
     {
         "titulo": "[PCI] Hospital e Maternidade Santo Antônio",
@@ -3170,16 +3160,6 @@
         "data_texto": "07/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Cocal do Sul",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cocal-do-sul-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
-        "resumo": "Prefeitura de Cocal do Sul SC Vagas até R$ 5.208,14Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 5.208,14",
-        "salario_numero": 5208.14,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Concórdia",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-concordia-sc-abre-concurso-publico-com-salarios-de-ate-6057",
         "resumo": "Prefeitura de Concórdia SC 8 vagas até R$ 6.057,51Vários CargosMédio / Técnico / Superior 03/12/2026",
@@ -3188,16 +3168,6 @@
         "uf": "SC",
         "data_limite": "2026-12-03",
         "data_texto": "03/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Correia Pinto",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-correia-pinto-sc-abre-concurso-publico-na-area-da-educacao",
-        "resumo": "Prefeitura de Correia Pinto SC 29 vagas até R$ 5.180,14Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 5.180,14",
-        "salario_numero": 5180.14,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Faxinal dos Guedes",
@@ -3260,16 +3230,6 @@
         "data_texto": "02/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Herval d'Oeste",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herval-doeste-sc-abre-vagas-para-diversos-cargos-na-area-da-educacao",
-        "resumo": "Prefeitura de Herval d'Oeste SC 10 vagas até R$ 3.900,16Professor, Supervisor EscolarMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 3.900,16",
-        "salario_numero": 3900.16,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Ibicaré",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ibicare-sc-abre-processo-seletivo-para-tecnico-em-enfermagem-do-samu",
         "resumo": "Prefeitura de Ibicaré SC Vagas até R$ 3.778,02Técnico em EnfermagemEnsino Técnico 03/12/2026",
@@ -3330,16 +3290,6 @@
         "data_texto": "15/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Lages - Secretaria da Saúde",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lages-sc-abre-selecao-para-diversos-cargos-na-secretaria-da-saude",
-        "resumo": "Prefeitura de Lages - Secretaria da Saúde SC 14 vagas até R$ 5.883,29Vários CargosFundamental / Médio / Técnico / Superior 16/11/2026",
-        "salario_texto": "R$ 5.883,29",
-        "salario_numero": 5883.29,
-        "uf": "SC",
-        "data_limite": "2026-11-16",
-        "data_texto": "16/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Lebon Régis e Secretaria Municipal de Educação",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil",
         "resumo": "Prefeitura de Lebon Régis e Secretaria Municipal de Educação SC 85 vagas até R$ 24.488,28Vários CargosFundamental / Médio / Técnico / Superior 05/12/2026",
@@ -3348,16 +3298,6 @@
         "uf": "SC",
         "data_limite": "2026-12-05",
         "data_texto": "05/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Luiz Alves",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luiz-alves-sc-abre-concurso-com-salarios-de-ate-8889",
-        "resumo": "Prefeitura de Luiz Alves SC 63 vagas até R$ 8.889,30Vários CargosFundamental / Médio / Técnico / Superior Reaberto até30/11/2026",
-        "salario_texto": "R$ 8.889,30",
-        "salario_numero": 8889.3,
-        "uf": "SC",
-        "data_limite": null,
-        "data_texto": null
     },
     {
         "titulo": "[PCI] Prefeitura de Luzerna",
@@ -3388,6 +3328,16 @@
         "uf": "SC",
         "data_limite": "2026-12-03",
         "data_texto": "03/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Major Gercino",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-major-gercino-sc-abre-concurso-publico-com-salarios-de-ate-5000",
+        "resumo": "Prefeitura de Major Gercino SC 5 vagas até R$ 5.000,00Vários CargosMédio / Superior 08/12/2026 a07/01/2027",
+        "salario_texto": "R$ 5.000,00",
+        "salario_numero": 5000.0,
+        "uf": "SC",
+        "data_limite": "2026-12-08",
+        "data_texto": "08/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Matos Costa",
@@ -3430,6 +3380,16 @@
         "data_texto": "12/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Passos Maia",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passos-maia-sc-abre-processo-seletivo-com-salarios-de-ate-20520",
+        "resumo": "Prefeitura de Passos Maia SC Cadastro de reserva até R$ 20.520,18Vários CargosFundamental / Médio / Técnico / Superior 21/12/2026",
+        "salario_texto": "R$ 20.520,18",
+        "salario_numero": 20520.18,
+        "uf": "SC",
+        "data_limite": "2026-12-21",
+        "data_texto": "21/12/2026"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Ponte Serrada",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-serrada-sc-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-20142",
         "resumo": "Prefeitura de Ponte Serrada SC Vagas até R$ 20.142,18Vários CargosFundamental / Médio / Técnico / Superior 31/12/2026",
@@ -3438,6 +3398,16 @@
         "uf": "SC",
         "data_limite": "2026-12-31",
         "data_texto": "31/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Porto Belo",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-belo-sc-abre-selecoes-na-educacao-com-salarios-de-ate-7746",
+        "resumo": "Prefeitura de Porto Belo SC Vagas até R$ 7.746,32Vários CargosFundamental / Médio / Superior 05/12/2026 a04/01/2027",
+        "salario_texto": "R$ 7.746,32",
+        "salario_numero": 7746.32,
+        "uf": "SC",
+        "data_limite": "2026-12-05",
+        "data_texto": "05/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Pouso Redondo",
@@ -3450,16 +3420,6 @@
         "data_texto": "18/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Salete",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-salete-sc-abre-processo-seletivo-com-salarios-de-ate-6347",
-        "resumo": "Prefeitura de Salete SC Vagas até R$ 6.347,69Vários CargosFundamental / Médio / Superior 30/11/2026",
-        "salario_texto": "R$ 6.347,69",
-        "salario_numero": 6347.69,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Santa Rosa de Lima",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-rosa-de-lima-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
         "resumo": "Prefeitura de Santa Rosa de Lima SC Cadastro de reserva até R$ 6.311,11Vários CargosFundamental / Médio / Técnico / Superior 02/12/2026",
@@ -3468,16 +3428,6 @@
         "uf": "SC",
         "data_limite": "2026-12-02",
         "data_texto": "02/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Santa Terezinha do Progresso",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-terezinha-do-progresso-sc-suspende-processo-seletivo",
-        "resumo": "Prefeitura de Santa Terezinha do Progresso SC Cadastro de reserva até R$ 3.800,00Vários CargosFundamental / Médio Suspenso",
-        "salario_texto": "R$ 3.800,00",
-        "salario_numero": 3800.0,
-        "uf": "SC",
-        "data_limite": null,
-        "data_texto": null
     },
     {
         "titulo": "[PCI] Prefeitura de Santo Amaro da Imperatriz",
@@ -3498,26 +3448,6 @@
         "uf": "SC",
         "data_limite": "2026-12-18",
         "data_texto": "18/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de São Carlos",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-carlos-sc-abre-processos-seletivos-para-cadastro-de-reserva",
-        "resumo": "Prefeitura de São Carlos SC Cadastro de reserva até R$ 22.623,36Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 22.623,36",
-        "salario_numero": 22623.36,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de São Francisco do Sul",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-do-sul-sc-abre-selecao-para-professores-e-tecnicos-pedagogicos",
-        "resumo": "Prefeitura de São Francisco do Sul SC Cadastro de reserva até R$ 5.198,96Professor, Técnico PedagógicoMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 5.198,96",
-        "salario_numero": 5198.96,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de São Joaquim",
@@ -3548,16 +3478,6 @@
         "uf": "SC",
         "data_limite": "2026-12-09",
         "data_texto": "09/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Schroeder",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-processo-seletivo-para-a-secretaria-de-saneamento-e-gestao-ambiental",
-        "resumo": "Prefeitura de Schroeder SC 3 vagas até R$ 3.955,28Operador de Máquinas II, Encanador, Operador de ETA/ETEFundamental / Médio 30/11/2026",
-        "salario_texto": "R$ 3.955,28",
-        "salario_numero": 3955.28,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Schroeder",
@@ -3638,16 +3558,6 @@
         "uf": "SC",
         "data_limite": "2026-12-05",
         "data_texto": "05/12/2026"
-    },
-    {
-        "titulo": "[PCI] SAMU - Serviço de Atendimento Móvel de Urgência",
-        "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-vaga-para-assistente-de-departamento-pessoal-pcd-no-samu-em-florianopolis",
-        "resumo": "SAMU - Serviço de Atendimento Móvel de Urgência SC 1 vaga até R$ 2.259,60Assistente de Departamento Pessoal IEnsino Médio 30/11/2026",
-        "salario_texto": "R$ 2.259,60",
-        "salario_numero": 2259.6,
-        "uf": "SC",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] SANEFRAI - Autarquia Municipal de Saneamento de Fraiburgo",
@@ -3740,6 +3650,16 @@
         "data_texto": "11/01/2027"
     },
     {
+        "titulo": "[PCI] CONFEF - Conselho Federal de Educação Física",
+        "link": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
+        "resumo": "CONFEF - Conselho Federal de Educação Física DF 32 vagas até R$ 9.350,00Vários CargosMédio / Superior 11/01/2027",
+        "salario_texto": "R$ 9.350,00",
+        "salario_numero": 9350.0,
+        "uf": "DF",
+        "data_limite": "2027-01-11",
+        "data_texto": "11/01/2027"
+    },
+    {
         "titulo": "[PCI] DPDF - Defensoria Pública do Distrito Federal",
         "link": "https://www.pciconcursos.com.br/noticias/dpdf-abre-concurso-publico-para-analista-de-apoio-a-assistencia-judiciaria",
         "resumo": "DPDF - Defensoria Pública do Distrito Federal DF 7 vagas até R$ 11.514,95Analista de Apoio à Assistência JudiciáriaSuperior 03/12/2026 a07/01/2027",
@@ -3758,6 +3678,16 @@
         "uf": "DF",
         "data_limite": "2026-12-02",
         "data_texto": "02/12/2026"
+    },
+    {
+        "titulo": "[PCI] IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
+        "link": "https://www.pciconcursos.com.br/noticias/igesdf-df-abre-quatro-selecoes-para-cadastro-reserva-com-salarios-de-ate-5886",
+        "resumo": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal DF Vagas até R$ 5.886,92Vários CargosMédio / Técnico / Superior 09/12/2026",
+        "salario_texto": "R$ 5.886,92",
+        "salario_numero": 5886.92,
+        "uf": "DF",
+        "data_limite": "2026-12-09",
+        "data_texto": "09/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Aparecida de Goiânia",
@@ -3820,16 +3750,6 @@
         "data_texto": "11/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Alto Paraíso de Goiás",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-paraiso-de-goias-go-abre-selecao-para-agentes-de-saude-e-de-endemias",
-        "resumo": "Prefeitura de Alto Paraíso de Goiás GO 15 vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio 30/11/2026",
-        "salario_texto": "R$ 3.242,00",
-        "salario_numero": 3242.0,
-        "uf": "GO",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Campo Limpo de Goiás e Câmara de Campo Limpo de Goiás",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-campo-limpo-de-goias-go-anunciam-concurso-publico-com-diversas-vagas",
         "resumo": "Prefeitura de Campo Limpo de Goiás e Câmara de Campo Limpo de Goiás GO 105 vagas até R$ 4.042,61Vários CargosFundamental / Médio / Superior 21/12/2026 a21/01/2027",
@@ -3850,6 +3770,16 @@
         "data_texto": "24/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Ceres",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ceres-go-abre-processo-seletivo-com-31-vagas-e-salarios-de-ate-2850",
+        "resumo": "Prefeitura de Ceres GO 31 vagas até R$ 2.850,00Vários CargosFundamental / Médio 03 a08/12/2026",
+        "salario_texto": "R$ 2.850,00",
+        "salario_numero": 2850.0,
+        "uf": "GO",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] Prefeitura de Corumbaíba",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
         "resumo": "Prefeitura de Corumbaíba GO 209 vagas até R$ 11.912,14Vários CargosFundamental / Médio / Técnico / Superior 04 a26/01/2027",
@@ -3858,16 +3788,6 @@
         "uf": "GO",
         "data_limite": null,
         "data_texto": null
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Professor Jamil",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-professor-jamil-go-abre-concurso-para-agente-de-fiscalizacao-publica",
-        "resumo": "Prefeitura de Professor Jamil GO 6 vagas até R$ 2.802,07Agente de Fiscalização PúblicaEnsino Médio 30/11/2026",
-        "salario_texto": "R$ 2.802,07",
-        "salario_numero": 2802.07,
-        "uf": "GO",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de São Francisco de Goiás",
@@ -3890,16 +3810,6 @@
         "data_texto": null
     },
     {
-        "titulo": "[PCI] Prefeitura de Uirapuru",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-uirapuru-go-abre-concurso-publico-com-salarios-de-ate-4428",
-        "resumo": "Prefeitura de Uirapuru GO 21 vagas até R$ 4.428,13Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 4.428,13",
-        "salario_numero": 4428.13,
-        "uf": "GO",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura e Câmara de Faina",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-faina-go-reabrem-concurso-publico-com-diversas-vagas",
         "resumo": "Prefeitura e Câmara de Faina GO 70 vagas até R$ 13.530,00Vários CargosFundamental / Médio / Técnico / Superior Reaberto até03/12/2026",
@@ -3920,16 +3830,6 @@
         "data_texto": "04/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Chapadão do Sul",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-chapadao-do-sul-ms-abre-selecao-para-profissionais-da-educacao",
-        "resumo": "Prefeitura de Chapadão do Sul MS 46 vagas até R$ 6.101,43Vários CargosFundamental / Médio / Superior 01/12/2026",
-        "salario_texto": "R$ 6.101,43",
-        "salario_numero": 6101.43,
-        "uf": "MS",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Costa Rica",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-costa-rica-ms-abre-concurso-com-80-vagas-para-guarda-civil-municipal",
         "resumo": "Prefeitura de Costa Rica MS 20 vagas até R$ 1.700,00Guarda Civil MunicipalEnsino Médio 14/12/2026 a10/01/2027",
@@ -3938,6 +3838,16 @@
         "uf": "MS",
         "data_limite": "2026-12-14",
         "data_texto": "14/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Pedro Gomes",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-gomes-ms-abre-selecao-para-17-vagas-e-cadastro-reserva",
+        "resumo": "Prefeitura de Pedro Gomes MS 17 vagas até R$ 2.794,16Vários CargosFundamental / Médio / Superior 03/12/2026",
+        "salario_texto": "R$ 2.794,16",
+        "salario_numero": 2794.16,
+        "uf": "MS",
+        "data_limite": "2026-12-03",
+        "data_texto": "03/12/2026"
     },
     {
         "titulo": "[PCI] Secretaria Municipal de Educação, Cultura e Esportes",
@@ -3950,14 +3860,14 @@
         "data_texto": "02/12/2026"
     },
     {
-        "titulo": "[PCI] Câmara de Cuiabá",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-cuiaba-mt-abre-concurso-publico-com-salarios-de-ate-11629",
-        "resumo": "Câmara de Cuiabá MT 26 vagas até R$ 11.629,67Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 11.629,67",
-        "salario_numero": 11629.67,
-        "uf": "MT",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "titulo": "[PCI] Semed - Secretaria Municipal de Educação de Jardim",
+        "link": "https://www.pciconcursos.com.br/noticias/semed-de-jardim-ms-abre-processos-seletivos-com-40-vagas-para-profissionais-da-educacao",
+        "resumo": "Semed - Secretaria Municipal de Educação de Jardim MS 40 vagas até R$ 2.000,00Professor, Profissional de Apoio em Ambiente Escolar, Educador InfantilMédio / Superior 07/12/2026",
+        "salario_texto": "R$ 2.000,00",
+        "salario_numero": 2000.0,
+        "uf": "MS",
+        "data_limite": "2026-12-07",
+        "data_texto": "07/12/2026"
     },
     {
         "titulo": "[PCI] Câmara de Colíder",
@@ -3968,6 +3878,16 @@
         "uf": "MT",
         "data_limite": "2026-12-03",
         "data_texto": "03/12/2026"
+    },
+    {
+        "titulo": "[PCI] Câmara de Cuiabá",
+        "link": "https://www.pciconcursos.com.br/noticias/camara-de-cuiaba-mt-abre-concurso-publico-com-salarios-de-ate-11629",
+        "resumo": "Câmara de Cuiabá MT 26 vagas até R$ 11.629,67Vários CargosMédio / Superior 30/11/2026",
+        "salario_texto": "R$ 11.629,67",
+        "salario_numero": 11629.67,
+        "uf": "MT",
+        "data_limite": "2026-11-30",
+        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Barra do Garças",
@@ -3988,46 +3908,6 @@
         "uf": "MT",
         "data_limite": "2027-01-07",
         "data_texto": "07/01/2027"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Cáceres",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caceres-mt-abre-processo-seletivo-com-salarios-de-ate-7226",
-        "resumo": "Prefeitura de Cáceres MT 30 vagas até R$ 7.226,74Vários CargosFundamental / Médio / Superior 30/11/2026",
-        "salario_texto": "R$ 7.226,74",
-        "salario_numero": 7226.74,
-        "uf": "MT",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Campo Novo do Parecis",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-novo-do-parecis-mt-abre-processo-seletivo-para-a-educacao",
-        "resumo": "Prefeitura de Campo Novo do Parecis MT Cadastro reserva até R$ 6.464,98Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 6.464,98",
-        "salario_numero": 6464.98,
-        "uf": "MT",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Carlinda",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carlinda-mt-abre-processo-seletivo-para-professores",
-        "resumo": "Prefeitura de Carlinda MT 26 vagas até R$ 4.413,91Professor Substituto, PedagogoSuperior 01/12/2026",
-        "salario_texto": "R$ 4.413,91",
-        "salario_numero": 4413.91,
-        "uf": "MT",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Comodoro",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-comodoro-mt-abre-selecao-para-formacao-de-cadastro-de-reserva-na-saude",
-        "resumo": "Prefeitura de Comodoro MT 31 vagas até R$ 7.929,74Vários CargosFundamental / Médio / Técnico / Superior 01/12/2026",
-        "salario_texto": "R$ 7.929,74",
-        "salario_numero": 7929.74,
-        "uf": "MT",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Cotriguaçu",
@@ -4080,24 +3960,24 @@
         "data_texto": "08/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Nova Ubiratã",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-ubirata-mt-abre-selecao-com-vagas-e-cadastro-de-reserva-em-diversos-cargos",
-        "resumo": "Prefeitura de Nova Ubiratã MT 66 vagas até R$ 6.562,12Vários CargosFundamental / Médio / Técnico / Superior 30/11/2026",
-        "salario_texto": "R$ 6.562,12",
-        "salario_numero": 6562.12,
-        "uf": "MT",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Novo São Joaquim",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979",
-        "resumo": "Prefeitura de Novo São Joaquim MT 266 vagas até R$ 11.979,03Vários CargosFundamental / Médio / Técnico / Superior 02/12/2026 a04/01/2027",
+        "resumo": "Prefeitura de Novo São Joaquim MT 266 vagas até R$ 11.979,03Vários CargosFundamental / Médio / Técnico / Superior 04/01/2027",
         "salario_texto": "R$ 11.979,03",
         "salario_numero": 11979.03,
         "uf": "MT",
-        "data_limite": "2026-12-02",
-        "data_texto": "02/12/2026"
+        "data_limite": "2027-01-04",
+        "data_texto": "04/01/2027"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Porto Esperidião",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-esperidiao-mt-abre-processo-seletivo-com-72-vagas-e-salarios-de-ate-4008",
+        "resumo": "Prefeitura de Porto Esperidião MT 72 vagas até R$ 4.008,25Vários CargosFundamental / Médio / Superior 16 a24/12/2026",
+        "salario_texto": "R$ 4.008,25",
+        "salario_numero": 4008.25,
+        "uf": "MT",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] Prefeitura de Rio Branco e Câmara de Rio Branco",
@@ -4128,16 +4008,6 @@
         "uf": "MT",
         "data_limite": null,
         "data_texto": null
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Tabaporã",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tabapora-mt-abre-selecao-com-salarios-de-ate-9677",
-        "resumo": "Prefeitura de Tabaporã MT 165 vagas até R$ 9.677,25Vários CargosFundamental / Médio / Técnico / Superior 01/12/2026",
-        "salario_texto": "R$ 9.677,25",
-        "salario_numero": 9677.25,
-        "uf": "MT",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Vila Bela da Santíssima Trindade",
@@ -4175,6 +4045,16 @@
         "resumo": "SME - Secretaria Municipal de Educação de Juruena (Prefeitura de Juruena) MT Vagas até R$ 4.642,85Vários CargosFundamental / Médio / Superior 07 a09/12/2026",
         "salario_texto": "R$ 4.642,85",
         "salario_numero": 4642.85,
+        "uf": "MT",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] SMS - Secretaria Municipal de Saúde de Cuiabá",
+        "link": "https://www.pciconcursos.com.br/noticias/sms-cuiaba-mt-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-com-salarios-de-ate-10-9-mil",
+        "resumo": "SMS - Secretaria Municipal de Saúde de Cuiabá MT Vagas até R$ 10.980,96Vários CargosMédio / Superior 07 a17/12/2026",
+        "salario_texto": "R$ 10.980,96",
+        "salario_numero": 10980.96,
         "uf": "MT",
         "data_limite": null,
         "data_texto": null
@@ -4262,12 +4142,12 @@
     {
         "titulo": "[PCI] Prefeitura de Breves",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-breves-pa-abre-processo-seletivo-com-77-vagas-para-a-secretaria-de-saude",
-        "resumo": "Prefeitura de Breves PA 77 vagas até R$ 1.632,12Vários CargosFundamental / Médio / Técnico / Superior 02 a03/12/2026",
+        "resumo": "Prefeitura de Breves PA 77 vagas até R$ 1.632,12Vários CargosFundamental / Médio / Técnico / Superior 03/12/2026",
         "salario_texto": "R$ 1.632,12",
         "salario_numero": 1632.12,
         "uf": "PA",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-03",
+        "data_texto": "03/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Novo Repartimento",
@@ -4310,26 +4190,6 @@
         "data_texto": "07/12/2026"
     },
     {
-        "titulo": "[PCI] SEMUSA - Secretaria Municipal de Saúde de Porto Velho",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-velho-ro-prorroga-inscricoes-para-concurso-publico",
-        "resumo": "SEMUSA - Secretaria Municipal de Saúde de Porto Velho RO 1554 vagas até R$ 9.828,19Vários CargosFundamental / Médio / Técnico / Superior Prorrogado até16/11/2026",
-        "salario_texto": "R$ 9.828,19",
-        "salario_numero": 9828.19,
-        "uf": "RO",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[PCI] Câmara de Oliveira de Fátima",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-oliveira-de-fatima-to-abre-concurso-publico-com-cinco-vagas-imediatas",
-        "resumo": "Câmara de Oliveira de Fátima TO 5 vagas até R$ 1.800,00Auxiliar de Serviços Gerais, Vigia, Assistente AdministrativoFundamental / Médio 30/11/2026",
-        "salario_texto": "R$ 1.800,00",
-        "salario_numero": 1800.0,
-        "uf": "TO",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] Câmara de Paraíso do Tocantins",
         "link": "https://www.pciconcursos.com.br/noticias/camara-de-paraiso-do-tocantins-to-retifica-concurso-publico-com-salarios-de-ate-6244",
         "resumo": "Câmara de Paraíso do Tocantins TO 14 vagas até R$ 6.244,07Vários CargosFundamental / Médio / Técnico / Superior 18/12/2026",
@@ -4362,12 +4222,12 @@
     {
         "titulo": "[PCI] Secretaria Municipal de Assistência Social, Infância, Mulher e Direitos Humanos",
         "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-assistencia-social-de-delmiro-gouveia-al-abre-selecao-para-pedagogo",
-        "resumo": "Secretaria Municipal de Assistência Social, Infância, Mulher e Direitos Humanos AL 1 vaga até R$ 2.200,00Pedagogo(a)Superior 02 a09/12/2026",
+        "resumo": "Secretaria Municipal de Assistência Social, Infância, Mulher e Direitos Humanos AL 1 vaga até R$ 2.200,00Pedagogo(a)Superior 09/12/2026",
         "salario_texto": "R$ 2.200,00",
         "salario_numero": 2200.0,
         "uf": "AL",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-09",
+        "data_texto": "09/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Cordeiros",
@@ -4400,6 +4260,16 @@
         "data_texto": "02/12/2026"
     },
     {
+        "titulo": "[PCI] Secretaria Municipal de Educação de Quijingue",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quijingue-ba-abre-selecao-interna-com-45-vagas-para-gestao-escolar",
+        "resumo": "Secretaria Municipal de Educação de Quijingue BA 45 vagasdiretor, vice-diretor escolarSuperior 04/12/2026",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "BA",
+        "data_limite": "2026-12-04",
+        "data_texto": "04/12/2026"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Boa Viagem",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
         "resumo": "Prefeitura de Boa Viagem CE 1001 vagas até R$ 14.718,92Vários CargosFundamental / Médio / Técnico / Superior 07/12/2026",
@@ -4411,7 +4281,7 @@
     },
     {
         "titulo": "[PCI] Câmara de Banabuiú",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-banabuiu-ce-abre-concurso-publico-para-diversos-niveis-de-escolaridade",
+        "link": "https://www.pciconcursos.com.br/noticias/camara-de-banabuiu-ce-abre-concurso-publico-para-diversos-cargos",
         "resumo": "Câmara de Banabuiú CE 7 vagas até R$ 4.271,60Vários CargosFundamental / Médio / Superior 14/12/2026",
         "salario_texto": "R$ 4.271,60",
         "salario_numero": 4271.6,
@@ -4460,6 +4330,16 @@
         "data_texto": "10/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Martinópole",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-martinopole-ce-abre-selecao-com-49-vagas-e-salarios-de-ate-15000",
+        "resumo": "Prefeitura de Martinópole CE 49 vagas até R$ 15.000,00Vários CargosMédio / Técnico / Superior 14/12/2026",
+        "salario_texto": "R$ 15.000,00",
+        "salario_numero": 15000.0,
+        "uf": "CE",
+        "data_limite": "2026-12-14",
+        "data_texto": "14/12/2026"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Santana do Acaraú",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-abre-168-vagas-em-concurso-e-selecao-publica",
         "resumo": "Prefeitura de Santana do Acaraú CE 168 vagas até R$ 5.651,22Vários CargosFundamental / Médio / Técnico / Superior 04/12/2026 a04/01/2027",
@@ -4490,6 +4370,16 @@
         "data_texto": "09/12/2026"
     },
     {
+        "titulo": "[PCI] SMPS - Secretaria Municipal da Proteção Social",
+        "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-da-protecao-social-de-abaiara-ce-abre-selecao-para-cadastro-de-reserva",
+        "resumo": "SMPS - Secretaria Municipal da Proteção Social CE Cadastro de reserva até R$ 1.621,00Vários CargosFundamental / Médio 10 a11/12/2026",
+        "salario_texto": "R$ 1.621,00",
+        "salario_numero": 1621.0,
+        "uf": "CE",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] SEAD - Secretaria de Estado da Administração",
         "link": "https://www.pciconcursos.com.br/noticias/sead-ma-abre-concurso-publico-com-salarios-de-ate-14950",
         "resumo": "SEAD - Secretaria de Estado da Administração MA 2317 vagas até R$ 14.950,78Vários CargosMédio / Técnico / Superior 14/12/2026 a29/01/2027",
@@ -4498,16 +4388,6 @@
         "uf": "MA",
         "data_limite": "2026-12-14",
         "data_texto": "14/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Ribeirãozinho do Maranhão",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ribeiraozinho-do-maranhao-ma-publica-editais-de-concurso-e-processo-seletivo",
-        "resumo": "Prefeitura de Ribeirãozinho do Maranhão MA 211 vagas até R$ 6.500,00Vários CargosFundamental / Médio / Técnico / Superior 01/12/2026",
-        "salario_texto": "R$ 6.500,00",
-        "salario_numero": 6500.0,
-        "uf": "MA",
-        "data_limite": "2026-12-01",
-        "data_texto": "01/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de São Mateus do Maranhão",
@@ -4520,24 +4400,34 @@
         "data_texto": "07/12/2026"
     },
     {
+        "titulo": "[PCI] SEAD - Secretaria de Estado da Administração",
+        "link": "https://www.pciconcursos.com.br/noticias/sead-ma-abre-concurso-publico-com-446-vagas-e-salarios-de-ate-11662",
+        "resumo": "SEAD - Secretaria de Estado da Administração MA 446 vagas até R$ 11.662,98Vários CargosMédio / Superior 05/01 a04/02/2027",
+        "salario_texto": "R$ 11.662,98",
+        "salario_numero": 11662.98,
+        "uf": "MA",
+        "data_limite": "2026-01-05",
+        "data_texto": "05/01/2026"
+    },
+    {
         "titulo": "[PCI] SEAP - Secretaria de Estado de Administração Penitenciária",
         "link": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-selecoes-para-cadastro-reserva-com-salarios-de-ate-3952",
-        "resumo": "SEAP - Secretaria de Estado de Administração Penitenciária MA Vagas até R$ 3.952,58Especialista Penitenciário, Agente Penitenciário, Auxiliar PenitenciárioMédio / Superior 01 a15/12/2026",
+        "resumo": "SEAP - Secretaria de Estado de Administração Penitenciária MA Vagas até R$ 3.952,58Especialista Penitenciário, Agente Penitenciário, Auxiliar PenitenciárioMédio / Superior 15/12/2026",
         "salario_texto": "R$ 3.952,58",
         "salario_numero": 3952.58,
         "uf": "MA",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-15",
+        "data_texto": "15/12/2026"
     },
     {
         "titulo": "[PCI] SEAP - Secretaria de Estado de Administração Penitenciária",
         "link": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-seletivos-para-diversas-areas-em-unidades-prisionais",
-        "resumo": "SEAP - Secretaria de Estado de Administração Penitenciária MA Vagas até R$ 3.952,58Agente Penitenciário, Auxiliar Penitenciário, Especialista PenitenciárioMédio / Superior 01 a15/12/2026",
+        "resumo": "SEAP - Secretaria de Estado de Administração Penitenciária MA Vagas até R$ 3.952,58Agente Penitenciário, Auxiliar Penitenciário, Especialista PenitenciárioMédio / Superior 15/12/2026",
         "salario_texto": "R$ 3.952,58",
         "salario_numero": 3952.58,
         "uf": "MA",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-15",
+        "data_texto": "15/12/2026"
     },
     {
         "titulo": "[PCI] Câmara de Picuí",
@@ -4562,7 +4452,7 @@
     {
         "titulo": "[PCI] DPE - Defensoria Pública do Estado da Paraíba",
         "link": "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197",
-        "resumo": "DPE - Defensoria Pública do Estado da Paraíba PB 20 vagas até R$ 5.197,50Técnico da Defensoria, Analista da DefensoriaMédio / Superior Reabertura de02/12/2026 a04/01/2027",
+        "resumo": "DPE - Defensoria Pública do Estado da Paraíba PB 20 vagas até R$ 5.197,50Técnico da Defensoria, Analista da DefensoriaMédio / Superior Reaberto até04/01/2027",
         "salario_texto": "R$ 5.197,50",
         "salario_numero": 5197.5,
         "uf": "PB",
@@ -4620,16 +4510,6 @@
         "data_texto": "09/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de São José da Lagoa Tapada",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-lagoa-tapada-pb-abre-processo-seletivo-para-a-secretaria-de-educacao",
-        "resumo": "Prefeitura de São José da Lagoa Tapada PB 68 vagas até R$ 1.621,00Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 1.621,00",
-        "salario_numero": 1621.0,
-        "uf": "PB",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
-    },
-    {
         "titulo": "[PCI] PC - Polícia Civil",
         "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil",
         "resumo": "PC - Polícia Civil PE 1.315 vagas até R$ 13.560,00Agente de Polícia, Delegado de Polícia, Escrivão de PolíciaSuperior 16/12/2026",
@@ -4681,8 +4561,8 @@
     },
     {
         "titulo": "[PCI] PMPE - Polícia Militar de Pernambuco",
-        "link": "https://www.pciconcursos.com.br/noticias/pmpe-altera-periodo-de-inscricao-para-concurso-publico-de-soldados-e-oficiais",
-        "resumo": "PMPE - Polícia Militar de Pernambuco PE 1320 vagas até R$ 12.937,33Soldado, 2º TenenteMédio / Superior Prorrogado até23/11/2026",
+        "link": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+        "resumo": "PMPE - Polícia Militar de Pernambuco PE 1320 vagas até R$ 12.937,33Soldado, 2º TenenteMédio / Superior Reaberto até10/12/2026",
         "salario_texto": "R$ 12.937,33",
         "salario_numero": 12937.33,
         "uf": "PE",
@@ -4762,22 +4642,12 @@
     {
         "titulo": "[PCI] Secretaria Municipal de Saúde de Jataúba",
         "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
-        "resumo": "Secretaria Municipal de Saúde de Jataúba PE 13 vagas até R$ 1.621,00Agente Comunitário de Saúde, Agente Comunitário de EndemiasEnsino Médio 01 a15/12/2026",
+        "resumo": "Secretaria Municipal de Saúde de Jataúba PE 13 vagas até R$ 1.621,00Agente Comunitário de Saúde, Agente Comunitário de EndemiasEnsino Médio 15/12/2026",
         "salario_texto": "R$ 1.621,00",
         "salario_numero": 1621.0,
         "uf": "PE",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[PCI] Câmara de São João do Piauí",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-sao-joao-do-piaui-pi-abre-concurso-publico-para-controlador-interno",
-        "resumo": "Câmara de São João do Piauí PI 1 vaga até R$ 4.052,50Controlador InternoSuperior 30/11/2026",
-        "salario_texto": "R$ 4.052,50",
-        "salario_numero": 4052.5,
-        "uf": "PI",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
+        "data_limite": "2026-12-15",
+        "data_texto": "15/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Canto do Buriti",
@@ -4788,16 +4658,6 @@
         "uf": "PI",
         "data_limite": "2026-11-26",
         "data_texto": "26/11/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Cristino Castro",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cristino-castro-pi-abre-processo-seletivo-para-diversas-areas",
-        "resumo": "Prefeitura de Cristino Castro PI 132 vagas até R$ 2.565,31Vários CargosMédio / Superior 30/11/2026",
-        "salario_texto": "R$ 2.565,31",
-        "salario_numero": 2565.31,
-        "uf": "PI",
-        "data_limite": "2026-11-30",
-        "data_texto": "30/11/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Lagoa do Barro do Piauí",
@@ -4820,14 +4680,14 @@
         "data_texto": null
     },
     {
-        "titulo": "[PCI] Prefeitura de São João do Piauí",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-piaui-pi-revoga-suspensao-de-processo-seletivo-para-agente-de-endemias-e-de-saude",
-        "resumo": "Prefeitura de São João do Piauí PI 80 vagas até R$ 1.621,00Agente de Combate às Endemias, Agente Comunitário de SaúdeEnsino Médio 15/11/2026",
-        "salario_texto": "R$ 1.621,00",
-        "salario_numero": 1621.0,
+        "titulo": "[PCI] Prefeitura de Parnaíba",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parnaiba-pi-abre-concurso-publico-para-guarda-civil-municipal-com-100-vagas",
+        "resumo": "Prefeitura de Parnaíba PI 25 vagas até R$ 5.184,00Guarda Civil MunicipalEnsino Médio 01/03/2027",
+        "salario_texto": "R$ 5.184,00",
+        "salario_numero": 5184.0,
         "uf": "PI",
-        "data_limite": "2026-11-15",
-        "data_texto": "15/11/2026"
+        "data_limite": "2027-03-01",
+        "data_texto": "01/03/2027"
     },
     {
         "titulo": "[PCI] Prefeitura de São Julião",
@@ -4858,6 +4718,16 @@
         "uf": "RN",
         "data_limite": "2026-12-26",
         "data_texto": "26/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Alto do Rodrigues",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-do-rodrigues-rn-abre-selecao-com-144-vagas-para-educacao",
+        "resumo": "Prefeitura de Alto do Rodrigues RN 144 vagas até R$ 5.130,63Vários CargosMédio / Superior 04/12/2026",
+        "salario_texto": "R$ 5.130,63",
+        "salario_numero": 5130.63,
+        "uf": "RN",
+        "data_limite": "2026-12-04",
+        "data_texto": "04/12/2026"
     },
     {
         "titulo": "[JC] Processo seletivo da Ade Sampa está com inscrições abertas",
@@ -4990,6 +4860,16 @@
         "data_texto": null
     },
     {
+        "titulo": "[JC] Concurso CONFEF: edital abre 1.000 vagas com salários de até R$ 9,3 mil",
+        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-confef-edital-abre-1000-vagas-com-salarios-de-ate-r-93-mil-146878",
+        "resumo": "Confef 2026 Concurso Aberto Concurso CONFEF: edital abre 1.000 vagas com salários de até R$ 9,3 mil Ensino Médio | Ensino Superior...",
+        "salario_texto": "R$ 9,3",
+        "salario_numero": 9.3,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[JC] Concurso COREN SP abre inscrição para 280 vagas de níveis médio e superior",
         "link": "https://jcconcursos.com.br/noticia/concursos/concurso-coren-sp-abre-inscricao-para-niveis-medio-e-superior-146784",
         "resumo": "Coren (SP) 2026 Concurso Aberto Concurso COREN SP abre inscrição para 280 vagas de níveis médio e superior Ensino Médio | Ensino Superior...",
@@ -5020,16 +4900,6 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Concurso da Câmara de Cuiabá MT abre inscrições para 26 vagas e 11 cargos",
-        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-da-camara-de-cuiaba-mt-abre-inscricoes-para-26-vagas-e-11-cargos-146332",
-        "resumo": "Câmara de Cuiabá (MT) 2026 Concurso Aberto Concurso da Câmara de Cuiabá MT abre inscrições para 26 vagas e 11 cargos Ensino Médio | Ensino Técnico | Ensino Superior...",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
-        "uf": "MT",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[JC] Concurso Câmara de Fernandópolis SP inscreve para vários cargos; até R$ 5,1 mil",
         "link": "https://jcconcursos.com.br/noticia/concursos/concurso-camara-fernandopolis-sp-inscricao-96936",
         "resumo": "Câmara de Fernandópolis (SP) 2022 Concurso Aberto Concurso Câmara de Fernandópolis SP inscreve para vários cargos; até R$ 5,1 mil Ensino Médio | Ensino Superior...",
@@ -5046,16 +4916,6 @@
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "SP",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[JC] Concurso da Câmara de Unaí MG: inscrições abertas para analistas",
-        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-da-camara-de-unai-mg-inscricoes-abertas-para-analistas-146387",
-        "resumo": "Câmara de Unaí (MG) 2026 Concurso Aberto Concurso da Câmara de Unaí MG: inscrições abertas para analistas Ensino Superior...",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
-        "uf": "MG",
         "data_limite": null,
         "data_texto": null
     },
@@ -5106,16 +4966,6 @@
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "RJ",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[JC] Processo seletivo IBGE: últimas horas de inscrição para mais de 27 mil vagas",
-        "link": "https://jcconcursos.com.br/noticia/concursos/processo-seletivo-ibge-ultimas-horas-de-inscricao-para-mais-de-27-mil-vagas-146837",
-        "resumo": "IBGE 2026 – Recenseador Concurso Aberto Processo seletivo IBGE: últimas horas de inscrição para mais de 27 mil vagas Ensino Fundamental...",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
-        "uf": "Nacional/Outros",
         "data_limite": null,
         "data_texto": null
     },
@@ -5240,6 +5090,16 @@
         "data_texto": null
     },
     {
+        "titulo": "[JC] Concurso da PM PE reabre inscrições para cargos de oficiais médicos",
+        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-da-pm-pe-reabre-inscricoes-para-cargos-de-oficiais-medicos-146873",
+        "resumo": "PM PE 2026 Concurso Aberto Concurso da PM PE reabre inscrições para cargos de oficiais médicos Ensino Médio | Ensino Superior...",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "PE",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[JC] Concurso da Polícia Militar de SP inclui vagas para PcD e amplia inscrição",
         "link": "https://jcconcursos.com.br/noticia/concursos/concurso-da-policia-militar-de-sp-inclui-vagas-para-pcd-e-amplia-inscricao-146856",
         "resumo": "PM SP 2026 – Aluno-Soldado Concurso Aberto Concurso da Polícia Militar de SP inclui vagas para PcD e amplia inscrição Ensino Médio...",
@@ -5326,6 +5186,16 @@
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "SP",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[JC] Concurso da Prefeitura de Boa Viagem CE: abertas 3.006 vagas de todos os níveis",
+        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-da-prefeitura-de-boa-viagem-ce-inscricao-todos-os-niveis-escolares-146877",
+        "resumo": "Prefeitura de Boa Viagem (CE) 2026 Concurso Aberto Concurso da Prefeitura de Boa Viagem CE: abertas 3.006 vagas de todos os níveis Ensino Fundamental | Ensino Médio | Ensino Técnico | Ensino Superior...",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "CE",
         "data_limite": null,
         "data_texto": null
     },
@@ -5520,16 +5390,6 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Concurso da Prefeitura de São Carlos SP: abertas 21 vagas que pagam até R$ 9,7 mil",
-        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-da-prefeitura-de-sao-carlos-sp-inscricao-educacao-146635",
-        "resumo": "Prefeitura de São Carlos (SP) 2026 Concurso Aberto Concurso da Prefeitura de São Carlos SP: abertas 21 vagas que pagam até R$ 9,7 mil Ensino Médio | Ensino Superior...",
-        "salario_texto": "R$ 9,7",
-        "salario_numero": 9.7,
-        "uf": "SP",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[JC] Concurso de São João de Meriti RJ abre 649 vagas na educação",
         "link": "https://jcconcursos.com.br/noticia/concursos/concurso-de-sao-joao-de-meriti-rj-abre-vagas-na-educacao-146623",
         "resumo": "Prefeitura de São João de Meriti (RJ) 2026 Concurso Aberto Concurso de São João de Meriti RJ abre 649 vagas na educação Ensino Médio | Ensino Superior...",
@@ -5630,9 +5490,9 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Concurso UFABC: novo edital para docentes abre 79 vagas com inicial de R$ 13,7 mil",
-        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-ufabc-novo-edital-para-docentes-abre-79-vagas-com-inicial-de-r-137-mil-146429",
-        "resumo": "UFABC (SP) 2026 – Professor Concurso Aberto Concurso UFABC: novo edital para docentes abre 79 vagas com inicial de R$ 13,7 mil Ensino Superior...",
+        "titulo": "[JC] Concurso UFABC: inscrições abertas para 79 vagas e inicial de R$ 13,7 mil",
+        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-ufabc-inscricoes-abertas-para-professor-146879",
+        "resumo": "UFABC (SP) 2026 – Professor Concurso Aberto Concurso UFABC: inscrições abertas para 79 vagas e inicial de R$ 13,7 mil Ensino Superior...",
         "salario_texto": "R$ 13,7",
         "salario_numero": 13.7,
         "uf": "SP",
@@ -5670,9 +5530,9 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Concurso USP: saíram 9 editais para cargos de níveis médio e superior",
-        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-usp-sairam-9-editais-para-cargos-de-niveis-medio-e-superior-146202",
-        "resumo": "USP 2026 Concurso Aberto Concurso USP: saíram 9 editais para cargos de níveis médio e superior Ensino Médio | Ensino Técnico | Ensino Superior...",
+        "titulo": "[JC] Concurso da USP abre inscrições para cargos de níveis médio e superior",
+        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-da-usp-abre-inscricoes-para-cargos-de-niveis-medio-e-superior-146864",
+        "resumo": "USP 2026 Concurso Aberto Concurso da USP abre inscrições para cargos de níveis médio e superior Ensino Médio | Ensino Técnico | Ensino Superior...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
@@ -5692,7 +5552,17 @@
     {
         "titulo": "[JC] Concurso Unificado Maranhão: edital abre 2.317 vagas de níveis médio e superior",
         "link": "https://jcconcursos.com.br/noticia/concursos/concurso-unificado-maranhao-edital-abre-2317-vagas-de-niveis-medio-e-superior-146649",
-        "resumo": "Unificado MA 2026 Concurso Aberto Concurso Unificado Maranhão: edital abre 2.317 vagas de níveis médio e superior Ensino Médio | Ensino Técnico | Ensino Superior...",
+        "resumo": "Unificado MA 2026 – Edital nº 01 Concurso Aberto Concurso Unificado Maranhão: edital abre 2.317 vagas de níveis médio e superior Ensino Médio | Ensino Técnico | Ensino Superior...",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "MA",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[JC] Concurso Unificado Maranhão: segundo edital oferece 446 vagas em 5 órgãos",
+        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-unificado-maranhao-segundo-edital-oferece-446-vagas-em-5-orgaos-146884",
+        "resumo": "Unificado MA 2026 – Edital nº 02 Concurso Aberto Concurso Unificado Maranhão: segundo edital oferece 446 vagas em 5 órgãos Ensino Médio | Ensino Superior...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "MA",
@@ -5710,9 +5580,9 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Ofertas Cyber Monday Mercado Livre: desconto de 44% no Vivobook 15 da ASUS",
-        "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-cyber-monday-mercado-livre-desconto-de-44-no-vivobook-15-da-asus-736-146859",
-        "resumo": "Ofertas Cyber Monday Mercado Livre: desconto de 44% no Vivobook 15 da ASUSOfertas Cyber Monday: caixa JBL Boombox 4 com descontos de até 51%Ofertas Cyber Monday: ar condicionado Samsung WindFree com d...",
+        "titulo": "[JC] Ofertas do dia: Galaxy A37 e A57 da Samsung com até 55% de desconto",
+        "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-do-dia-galaxy-a37-e-a57-da-samsung-com-ate-55-de-desconto-740-146885",
+        "resumo": "Ofertas do dia: Galaxy A37 e A57 da Samsung com até 55% de descontoOfertas do dia: desconto de 41% na câmera GoPro LIT HEROEsquenta 12.12 Shopee: 60% de desconto no smartphone POCO X7 ProOfertas do di...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
@@ -5720,9 +5590,9 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Ofertas Cyber Monday: caixa JBL Boombox 4 com descontos de até 51%",
-        "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-cyber-monday-caixa-jbl-boombox-4-com-descontos-de-ate-51-735-146857",
-        "resumo": "Ofertas Cyber Monday Mercado Livre: desconto de 44% no Vivobook 15 da ASUSOfertas Cyber Monday: caixa JBL Boombox 4 com descontos de até 51%Ofertas Cyber Monday: ar condicionado Samsung WindFree com d...",
+        "titulo": "[JC] Ofertas do dia: desconto de 41% na câmera GoPro LIT HERO",
+        "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-do-dia-desconto-de-41-na-camera-gopro-lit-hero-739-146880",
+        "resumo": "Ofertas do dia: Galaxy A37 e A57 da Samsung com até 55% de descontoOfertas do dia: desconto de 41% na câmera GoPro LIT HEROEsquenta 12.12 Shopee: 60% de desconto no smartphone POCO X7 ProOfertas do di...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
@@ -5730,9 +5600,9 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Ofertas Cyber Monday: ar condicionado Samsung WindFree com desconto de 51%",
-        "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-cyber-monday-ar-condicionado-samsung-windfree-com-desconto-de-51-734-146852",
-        "resumo": "Ofertas Cyber Monday Mercado Livre: desconto de 44% no Vivobook 15 da ASUSOfertas Cyber Monday: caixa JBL Boombox 4 com descontos de até 51%Ofertas Cyber Monday: ar condicionado Samsung WindFree com d...",
+        "titulo": "[JC] Esquenta 12.12 Shopee: 60% de desconto no smartphone POCO X7 Pro",
+        "link": "https://jcconcursos.com.br/noticia/ofertas/esquenta-1212-shopee-60-de-desconto-no-smartphone-poco-x7-pro-738-146875",
+        "resumo": "Ofertas do dia: Galaxy A37 e A57 da Samsung com até 55% de descontoOfertas do dia: desconto de 41% na câmera GoPro LIT HEROEsquenta 12.12 Shopee: 60% de desconto no smartphone POCO X7 ProOfertas do di...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
@@ -5740,9 +5610,9 @@
         "data_texto": null
     },
     {
-        "titulo": "[JC] Ofertas Cyber Monday Mercado Livre: notebook Acer Aspire com desconto de 59%",
-        "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-cyber-monday-mercado-livre-notebook-acer-aspire-com-desconto-de-59-733-146849",
-        "resumo": "Ofertas Cyber Monday Mercado Livre: desconto de 44% no Vivobook 15 da ASUSOfertas Cyber Monday: caixa JBL Boombox 4 com descontos de até 51%Ofertas Cyber Monday: ar condicionado Samsung WindFree com d...",
+        "titulo": "[JC] Ofertas do dia: novo Galaxy S26 da Samsung com super descontos de até 47%",
+        "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-do-dia-novo-galaxy-s26-da-samsung-com-super-descontos-de-ate-47-737-146868",
+        "resumo": "Ofertas do dia: Galaxy A37 e A57 da Samsung com até 55% de descontoOfertas do dia: desconto de 41% na câmera GoPro LIT HEROEsquenta 12.12 Shopee: 60% de desconto no smartphone POCO X7 ProOfertas do di...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
