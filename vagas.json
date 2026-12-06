@@ -262,12 +262,12 @@
     {
         "titulo": "[PCI] Famesp - Fundação para o Desenvolvimento Médico e Hospitalar",
         "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-vaga-para-fonoaudiologo-com-salario-de-2923",
-        "resumo": "Famesp - Fundação para o Desenvolvimento Médico e Hospitalar SP 1 vaga até R$ 2.923,97FonoaudiólogoSuperior 06 a15/12/2026",
+        "resumo": "Famesp - Fundação para o Desenvolvimento Médico e Hospitalar SP 1 vaga até R$ 2.923,97FonoaudiólogoSuperior 15/12/2026",
         "salario_texto": "R$ 2.923,97",
         "salario_numero": 2923.97,
         "uf": "SP",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-15",
+        "data_texto": "15/12/2026"
     },
     {
         "titulo": "[PCI] FCM - Faculdade de Ciências Médicas",
@@ -1198,16 +1198,6 @@
         "uf": "SP",
         "data_limite": "2027-01-07",
         "data_texto": "07/01/2027"
-    },
-    {
-        "titulo": "[PCI] CMTC - Companhia Municipal de Transportes Coletivos",
-        "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
-        "resumo": "CMTC - Companhia Municipal de Transportes Coletivos RJ 100 vagas até R$ 3.592,09MotoristaFundamental 05/12/2026",
-        "salario_texto": "R$ 3.592,09",
-        "salario_numero": 3592.09,
-        "uf": "RJ",
-        "data_limite": "2026-12-05",
-        "data_texto": "05/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de São Gonçalo",
@@ -2352,12 +2342,12 @@
     {
         "titulo": "[PCI] Câmara de Paranaguá",
         "link": "https://www.pciconcursos.com.br/noticias/camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas",
-        "resumo": "Câmara de Paranaguá PR 20 vagas até R$ 10.055,18Vários CargosMédio / Técnico / Superior 06/12/2026 a06/01/2027",
+        "resumo": "Câmara de Paranaguá PR 20 vagas até R$ 10.055,18Vários CargosMédio / Técnico / Superior 06/01/2027",
         "salario_texto": "R$ 10.055,18",
         "salario_numero": 10055.18,
         "uf": "PR",
-        "data_limite": "2026-12-06",
-        "data_texto": "06/12/2026"
+        "data_limite": "2027-01-06",
+        "data_texto": "06/01/2027"
     },
     {
         "titulo": "[PCI] Câmara de Pinhão",
@@ -3060,16 +3050,6 @@
         "data_texto": "09/12/2026"
     },
     {
-        "titulo": "[PCI] CEPON - Centro de Pesquisas Oncológicas",
-        "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-anuncia-processos-seletivos-para-o-cepon-com-ganhos-de-ate-5225",
-        "resumo": "CEPON - Centro de Pesquisas Oncológicas SC 4 vagas até R$ 5.225,66Assistente Administrativo I, Enfermeiro I, Técnico de Enfermagem IMédio / Técnico / Superior 05/12/2026",
-        "salario_texto": "R$ 5.225,66",
-        "salario_numero": 5225.66,
-        "uf": "SC",
-        "data_limite": "2026-12-05",
-        "data_texto": "05/12/2026"
-    },
-    {
         "titulo": "[PCI] CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI",
         "link": "https://www.pciconcursos.com.br/noticias/cim-amfri-sc-abre-processo-seletivo-para-profissionais-de-nivel-superior",
         "resumo": "CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI SC Vagas até R$ 11.569,13Analista Ambiental, Contador, Médico(a) Veterinário(a)Superior 18/12/2026",
@@ -3138,16 +3118,6 @@
         "uf": "SC",
         "data_limite": "2026-12-22",
         "data_texto": "22/12/2026"
-    },
-    {
-        "titulo": "[PCI] Hospital e Maternidade Santo Antônio",
-        "link": "https://www.pciconcursos.com.br/noticias/hospital-e-maternidade-santo-antonio-sc-abre-processo-seletivo-com-21-vagas-e-cadastro-de-reserva",
-        "resumo": "Hospital e Maternidade Santo Antônio SC 21 vagas até R$ 8.492,43Vários CargosFundamental / Médio / Técnico / Superior 05/12/2026",
-        "salario_texto": "R$ 8.492,43",
-        "salario_numero": 8492.43,
-        "uf": "SC",
-        "data_limite": "2026-12-05",
-        "data_texto": "05/12/2026"
     },
     {
         "titulo": "[PCI] IMA - Instituto do Meio Ambiente do Estado de Santa Catarina",
@@ -3430,16 +3400,6 @@
         "data_texto": null
     },
     {
-        "titulo": "[PCI] Prefeitura de Lebon Régis e Secretaria Municipal de Educação",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil",
-        "resumo": "Prefeitura de Lebon Régis e Secretaria Municipal de Educação SC 85 vagas até R$ 24.488,28Vários CargosFundamental / Médio / Técnico / Superior 05/12/2026",
-        "salario_texto": "R$ 24.488,28",
-        "salario_numero": 24488.28,
-        "uf": "SC",
-        "data_limite": "2026-12-05",
-        "data_texto": "05/12/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Macieira",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-macieira-sc-abre-processo-seletivo-com-15-vagas-e-salarios-de-ate-24960",
         "resumo": "Prefeitura de Macieira SC 15 vagas até R$ 24.960,42Vários CargosFundamental / Médio / Técnico / Superior 07/12/2026",
@@ -3630,16 +3590,6 @@
         "data_texto": "02/01/2027"
     },
     {
-        "titulo": "[PCI] Prefeitura de Urussanga",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urussanga-sc-abre-selecao-para-cadastro-de-reserva-na-educacao",
-        "resumo": "Prefeitura de Urussanga SC Cadastro de reserva até R$ 5.685,60Assistente de Sala da Educação Infantil, Auxiliar de Sala, Professor de AEEMédio / Superior 05/12/2026",
-        "salario_texto": "R$ 5.685,60",
-        "salario_numero": 5685.6,
-        "uf": "SC",
-        "data_limite": "2026-12-05",
-        "data_texto": "05/12/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Vargem",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-sc-abre-concurso-com-70-vagas-e-salarios-de-ate-24-mil",
         "resumo": "Prefeitura de Vargem SC 70 vagas até R$ 24.027,75Vários CargosFundamental / Médio / Técnico / Superior 28/12/2026",
@@ -3668,16 +3618,6 @@
         "uf": "SC",
         "data_limite": "2026-12-16",
         "data_texto": "16/12/2026"
-    },
-    {
-        "titulo": "[PCI] Prefeitura do Município de Rio Rufino",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-rufino-sc-abre-selecoes-para-cadastro-de-reserva-em-diversas-areas",
-        "resumo": "Prefeitura do Município de Rio Rufino SC Vagas até R$ 5.339,50Vários CargosFundamental / Médio / Técnico / Superior 05/12/2026",
-        "salario_texto": "R$ 5.339,50",
-        "salario_numero": 5339.5,
-        "uf": "SC",
-        "data_limite": "2026-12-05",
-        "data_texto": "05/12/2026"
     },
     {
         "titulo": "[PCI] Secretaria de Educação e Cultura do Município de Águas de Chapecó",
@@ -4700,16 +4640,6 @@
         "data_texto": "08/12/2026"
     },
     {
-        "titulo": "[PCI] Câmara de Petrolina",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
-        "resumo": "Câmara de Petrolina PE 17 vagas até R$ 8.561,42Analista Legislativo, Procurador, Técnico LegislativoMédio / Superior 05/12/2026",
-        "salario_texto": "R$ 8.561,42",
-        "salario_numero": 8561.42,
-        "uf": "PE",
-        "data_limite": "2026-12-05",
-        "data_texto": "05/12/2026"
-    },
-    {
         "titulo": "[PCI] PC - Polícia Civil",
         "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil",
         "resumo": "PC - Polícia Civil PE 1.315 vagas até R$ 13.560,00Agente de Polícia, Delegado de Polícia, Escrivão de PolíciaSuperior 16/12/2026",
@@ -4738,6 +4668,16 @@
         "uf": "PE",
         "data_limite": "2026-12-28",
         "data_texto": "28/12/2026"
+    },
+    {
+        "titulo": "[PCI] Câmara de Petrolina",
+        "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
+        "resumo": "Câmara de Petrolina PE 17 vagas até R$ 8.561,42Analista Legislativo, Procurador, Técnico LegislativoMédio / Superior 05/12/2026",
+        "salario_texto": "R$ 8.561,42",
+        "salario_numero": 8561.42,
+        "uf": "PE",
+        "data_limite": "2026-12-05",
+        "data_texto": "05/12/2026"
     },
     {
         "titulo": "[PCI] CBM - Corpo de Bombeiros Militar",
