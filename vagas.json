@@ -30,6 +30,36 @@
         "data_texto": "04/01/2027"
     },
     {
+        "titulo": "[PCI] Com1ºDN - Comando do 1º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios",
+        "resumo": "Com1ºDN - Comando do 1º Distrito Naval 181 vagasVários CargosSuperior Prorrogado até11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios",
+        "resumo": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil 23 vagasVários CargosSuperior Prorrogado11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Comando do 7º Distrito Naval da Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios",
+        "resumo": "Comando do 7º Distrito Naval da Marinha do Brasil 18 vagasOficiais TemporáriosSuperior Prorrogado até11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] Marinha do Brasil",
         "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
         "resumo": "Marinha do Brasil 1000 vagas até R$ 2.505,10Militar da ativaEnsino Médio 25/01 a24/02/2027",
@@ -38,6 +68,26 @@
         "uf": "Nacional/Outros",
         "data_limite": "2026-01-25",
         "data_texto": "25/01/2026"
+    },
+    {
+        "titulo": "[PCI] Marinha do Brasil - Comando do 3º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
+        "resumo": "Marinha do Brasil - Comando do 3º Distrito Naval 35 vagasVários CargosSuperior Prorrogado11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Marinha do Brasil - Comando do 4º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
+        "resumo": "Marinha do Brasil - Comando do 4º Distrito Naval 26 vagasVários CargosSuperior Prorrogado até11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
@@ -230,6 +280,16 @@
         "data_texto": "14/01/2027"
     },
     {
+        "titulo": "[PCI] Com8ºDN - Comando do 8º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico",
+        "resumo": "Com8ºDN - Comando do 8º Distrito Naval SP 9 vagasVários CargosMédio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "SP",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
+    },
+    {
         "titulo": "[PCI] COMAER - Comando da Aeronáutica",
         "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-processo-seletivo-abre-173-vagas-para-sargentos-na-eear",
         "resumo": "COMAER - Comando da Aeronáutica SP 173 vagasSargento da AeronáuticaMédio / Técnico 05/01/2027",
@@ -238,6 +298,16 @@
         "uf": "SP",
         "data_limite": "2027-01-05",
         "data_texto": "05/01/2027"
+    },
+    {
+        "titulo": "[PCI] Comando do 8º Distrito Naval - Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
+        "resumo": "Comando do 8º Distrito Naval - Marinha do Brasil SP 39 vagasOficiais temporários RM2Superior Prorrogado até11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "SP",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] CONISCA - Consórcio Intermunicipal de Saúde do Circuito das Águas",
@@ -1400,6 +1470,16 @@
         "data_texto": "18/01/2027"
     },
     {
+        "titulo": "[PCI] Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias",
+        "resumo": "Marinha do Brasil RJ 358 vagasVários CargosFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "RJ",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Angra dos Reis",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
         "resumo": "Prefeitura de Angra dos Reis RJ 200 vagas até R$ 3.872,27Guarda Civil MunicipalEnsino Médio 21/12/2026",
@@ -1441,8 +1521,8 @@
     },
     {
         "titulo": "[PCI] UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro",
-        "link": "https://www.pciconcursos.com.br/noticias/uenf-rj-abre-selecao-com-46-vagas-para-bolsistas-de-apoio-ao-ensino-em-diversos-campi",
-        "resumo": "UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro RJ 46 vagas até R$ 4.000,00bolsista de apoio ao ensinoSuperior 08/01/2027",
+        "link": "https://www.pciconcursos.com.br/noticias/uenf-rj-retifica-selecao-com-48-vagas-para-bolsistas-de-apoio-ao-ensino",
+        "resumo": "UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro RJ 48 vagas até R$ 4.000,00Apoio ao ensinoSuperior 08/01/2027",
         "salario_texto": "R$ 4.000,00",
         "salario_numero": 4000.0,
         "uf": "RJ",
@@ -2060,6 +2140,16 @@
         "data_texto": "25/01/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Janaúba",
+        "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profissionais-em-2027",
+        "resumo": "Prefeitura de Janaúba MG Cadastro de reservaAuxiliar, Profissional de Apoio Escolar, Pedagogo, Professor, Monitor e MotoristaFundamental Incompleto / Médio / Magistério / Superior Incompleto / Superior 09/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "MG",
+        "data_limite": "2027-01-09",
+        "data_texto": "09/01/2027"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Juruaia",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juruaia-mg-abre-processo-seletivo-com-vagas-para-educacao-especial",
         "resumo": "Prefeitura de Juruaia MG 5 vagas até R$ 1.700,00Profissional de Apoio EscolarEnsino Médio 29/12/2026",
@@ -2290,6 +2380,16 @@
         "data_texto": "21/01/2027"
     },
     {
+        "titulo": "[PCI] Prefeitura de São João do Paraíso",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao",
+        "resumo": "Prefeitura de São João do Paraíso MG Cadastro reserva até R$ 3.078,37Vários CargosFundamental / Médio / Superior Prorrogado até01/01/2027",
+        "salario_texto": "R$ 3.078,37",
+        "salario_numero": 3078.37,
+        "uf": "MG",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] Prefeitura de São José do Divino",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos",
         "resumo": "Prefeitura de São José do Divino MG 64 vagas até R$ 3.242,00Vários CargosFundamental / Médio / Técnico / Superior 11/01 a10/02/2027",
@@ -2338,16 +2438,6 @@
         "uf": "MG",
         "data_limite": "2027-01-08",
         "data_texto": "08/01/2027"
-    },
-    {
-        "titulo": "[PCI] Prefeitura de Timóteo",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-timoteo-mg-abre-processo-seletivo-com-25-vagas-para-assistencia-social",
-        "resumo": "Prefeitura de Timóteo MG 25 vagas até R$ 4.269,00Vários CargosMédio / Superior 24/12/2026",
-        "salario_texto": "R$ 4.269,00",
-        "salario_numero": 4269.0,
-        "uf": "MG",
-        "data_limite": "2026-12-24",
-        "data_texto": "24/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Tocos do Moji",
@@ -2500,6 +2590,26 @@
         "data_texto": null
     },
     {
+        "titulo": "[PCI] Prefeitura de Afonso Cláudio",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-afonso-claudio-es-abre-selecao-para-cargo-de-motorista-na-educacao",
+        "resumo": "Prefeitura de Afonso Cláudio ES Cadastro de reservaMotoristaFundamental 29/12/2026 a05/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "ES",
+        "data_limite": "2026-12-29",
+        "data_texto": "29/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Alegre",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alegre-es-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos",
+        "resumo": "Prefeitura de Alegre ES Cadastro reserva até R$ 5.258,82Vários CargosFundamental / Médio / Técnico / Superior 01 a05/02/2027",
+        "salario_texto": "R$ 5.258,82",
+        "salario_numero": 5258.82,
+        "uf": "ES",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] Prefeitura de Divino de São Lourenço",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divino-de-sao-lourenco-es-abre-selecao-para-tratorista",
         "resumo": "Prefeitura de Divino de São Lourenço ES Vagas até R$ 2.308,11tratoristaFundamental Apenas dia04/01/2027",
@@ -2540,6 +2650,16 @@
         "data_texto": "28/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Pinheiros",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinheiros-es-abre-processo-seletivo-para-profissionais-de-todos-os-niveis-de-escolaridade",
+        "resumo": "Prefeitura de Pinheiros ES Cadastro reserva até R$ 5.441,85Vários CargosFundamental Incompleto / Fundamental / Médio / Superior 11 a17/01/2027",
+        "salario_texto": "R$ 5.441,85",
+        "salario_numero": 5441.85,
+        "uf": "ES",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] Prefeitura de Santa Teresa",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
         "resumo": "Prefeitura de Santa Teresa ES 356 vagas até R$ 7.280,00Vários CargosFundamental / Médio / Técnico / Superior 14/01/2027",
@@ -2558,6 +2678,26 @@
         "uf": "ES",
         "data_limite": "2026-12-28",
         "data_texto": "28/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Sooretama",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sooretama-es-abre-processo-seletivo-para-profissionais-da-educacao",
+        "resumo": "Prefeitura de Sooretama ES Cadastro reservaVários CargosSuperior 28/12/2026",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "ES",
+        "data_limite": "2026-12-28",
+        "data_texto": "28/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Vitória - Secretaria Municipal de Saúde",
+        "link": "https://www.pciconcursos.com.br/noticias/seges-de-vitoria-es-abre-vagas-para-tecnicos-em-protese-e-higiene-dental",
+        "resumo": "Prefeitura de Vitória - Secretaria Municipal de Saúde ES 2 vagas até R$ 2.267,88Técnico em Prótese Dentária, Técnico em Higiene DentalMédio / Técnico 30/12/2026 a12/01/2027",
+        "salario_texto": "R$ 2.267,88",
+        "salario_numero": 2267.88,
+        "uf": "ES",
+        "data_limite": "2026-12-30",
+        "data_texto": "30/12/2026"
     },
     {
         "titulo": "[PCI] SAAE - Serviço Autônomo de Água e Esgoto de João Neiva",
@@ -2960,6 +3100,26 @@
         "data_texto": "15/01/2027"
     },
     {
+        "titulo": "[PCI] Com5ºDN - Comando do 5º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario",
+        "resumo": "Com5ºDN - Comando do 5º Distrito Naval RS 27 vagasVários CargosFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "RS",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
+    },
+    {
+        "titulo": "[PCI] Comando do 5º Distrito Naval da Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs",
+        "resumo": "Comando do 5º Distrito Naval da Marinha do Brasil RS 6 vagasOficiais TemporáriosSuperior Prorrogado até10/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "RS",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] FHSTE - Fundação Hospitalar Santa Terezinha de Erechim",
         "link": "https://www.pciconcursos.com.br/noticias/fundacao-hospitalar-santa-terezinha-de-erechim-rs-abre-selecao-para-cadastro-reserva-e-preenchimento-imediato",
         "resumo": "FHSTE - Fundação Hospitalar Santa Terezinha de Erechim RS 1 vaga até R$ 2.886,92Auxiliar de Copa e Cozinha, Auxiliar de Serviços Gerais, CozinheiroFundamental / Médio 08/01/2027",
@@ -3180,16 +3340,6 @@
         "data_texto": "08/01/2027"
     },
     {
-        "titulo": "[PCI] Prefeitura de Forquetinha",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-forquetinha-rs-abre-processo-seletivo-para-instrutor-de-atividades-fisicas",
-        "resumo": "Prefeitura de Forquetinha RS 2 vagas até R$ 3.000,00Instrutor de Atividades FísicasSuperior 24/12/2026",
-        "salario_texto": "R$ 3.000,00",
-        "salario_numero": 3000.0,
-        "uf": "RS",
-        "data_limite": "2026-12-24",
-        "data_texto": "24/12/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Gramado",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-concurso-com-190-vagas-e-cadastro-reserva-na-educacao",
         "resumo": "Prefeitura de Gramado RS 190 vagas até R$ 6.458,06Vários CargosMédio / Superior 28/12/2026 a28/01/2027",
@@ -3332,12 +3482,12 @@
     {
         "titulo": "[PCI] Prefeitura de Pelotas",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pelotas-rs-abre-selecao-para-merendeiras-com-50-vagas-imediatas",
-        "resumo": "Prefeitura de Pelotas RS 50 vagas até R$ 1.884,75MerendeiraFundamental 25 a31/12/2026",
+        "resumo": "Prefeitura de Pelotas RS 50 vagas até R$ 1.884,75MerendeiraFundamental 31/12/2026",
         "salario_texto": "R$ 1.884,75",
         "salario_numero": 1884.75,
         "uf": "RS",
-        "data_limite": null,
-        "data_texto": null
+        "data_limite": "2026-12-31",
+        "data_texto": "31/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Piratini",
@@ -3388,6 +3538,16 @@
         "uf": "RS",
         "data_limite": null,
         "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Prefeitura de São João da Urtiga",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-da-urtiga-rs-abre-vagas-para-educador-fisico",
+        "resumo": "Prefeitura de São João da Urtiga RS 2 vagas até R$ 2.599,74Educador FísicoSuperior 28/12/2026 a08/01/2027",
+        "salario_texto": "R$ 2.599,74",
+        "salario_numero": 2599.74,
+        "uf": "RS",
+        "data_limite": "2026-12-28",
+        "data_texto": "28/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de São Marcos",
@@ -3942,7 +4102,7 @@
     {
         "titulo": "[PCI] Prefeitura de Lages",
         "link": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
-        "resumo": "Prefeitura de Lages SC 44 vagas até R$ 21.487,18Vários CargosFundamental / Médio / Superior 14/01/2027",
+        "resumo": "Prefeitura de Lages SC 43 vagas até R$ 21.487,18Vários CargosAlfabetizado / Fundamental Incompleto / Fundamental / Médio / Técnico / Superior 14/01/2027",
         "salario_texto": "R$ 21.487,18",
         "salario_numero": 21487.18,
         "uf": "SC",
@@ -4380,6 +4540,16 @@
         "data_texto": "11/01/2027"
     },
     {
+        "titulo": "[PCI] Com7ºDN - Comando do 7º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios",
+        "resumo": "Com7ºDN - Comando do 7º Distrito Naval DF 37 vagasVários CargosFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "DF",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
+    },
+    {
         "titulo": "[PCI] CONFEF - Conselho Federal de Educação Física",
         "link": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
         "resumo": "CONFEF - Conselho Federal de Educação Física DF 32 vagas até R$ 9.350,00Vários CargosMédio / Superior 11/01/2027",
@@ -4398,16 +4568,6 @@
         "uf": "DF",
         "data_limite": "2027-01-07",
         "data_texto": "07/01/2027"
-    },
-    {
-        "titulo": "[PCI] IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
-        "link": "https://www.pciconcursos.com.br/noticias/igesdf-df-anuncia-processos-seletivos-para-niveis-fundamental-medio-e-superior",
-        "resumo": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal DF Cadastro reserva até R$ 4.451,35Analista I, Recepcionista, Auxiliar de Manutenção PredialFundamental / Médio / Superior 24/12/2026",
-        "salario_texto": "R$ 4.451,35",
-        "salario_numero": 4451.35,
-        "uf": "DF",
-        "data_limite": "2026-12-24",
-        "data_texto": "24/12/2026"
     },
     {
         "titulo": "[PCI] IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
@@ -4480,16 +4640,6 @@
         "data_texto": "18/01/2026"
     },
     {
-        "titulo": "[PCI] Câmara de Santa Helena de Goiás",
-        "link": "https://www.pciconcursos.com.br/noticias/camara-de-santa-helena-de-goias-go-abre-concurso-publico-com-salarios-de-ate-3386",
-        "resumo": "Câmara de Santa Helena de Goiás GO 25 vagas até R$ 3.386,33Vários CargosFundamental / Médio / Superior 13/01/2027",
-        "salario_texto": "R$ 3.386,33",
-        "salario_numero": 3386.33,
-        "uf": "GO",
-        "data_limite": "2027-01-13",
-        "data_texto": "13/01/2027"
-    },
-    {
         "titulo": "[PCI] FME - Fundo Municipal de Educação de Cachoeira Dourada",
         "link": "https://www.pciconcursos.com.br/noticias/fundo-municipal-de-educacao-de-cachoeira-dourada-go-abre-selecao-com-52-vagas-e-cadastro-reserva",
         "resumo": "FME - Fundo Municipal de Educação de Cachoeira Dourada GO 52 vagas + 88 vagas de CR até R$ 3.500,00Vários CargosFundamental / Médio / Técnico / Superior 30/12/2026",
@@ -4532,7 +4682,7 @@
     {
         "titulo": "[PCI] Prefeitura de Campos Belos",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campos-belos-go-abre-selecao-com-14-vagas-e-cadastro-reserva",
-        "resumo": "Prefeitura de Campos Belos GO 14 vagas até R$ 1.684,22Auxiliar de Serviços Gerais, MotoristaFundamental 04 a08/01/2027",
+        "resumo": "Prefeitura de Campos Belos GO 14 vagas até R$ 1.684,22Auxiliar de Serviços Gerais, MotoristaFundamental Incompleto 04 a08/01/2027",
         "salario_texto": "R$ 1.684,22",
         "salario_numero": 1684.22,
         "uf": "GO",
@@ -4542,12 +4692,12 @@
     {
         "titulo": "[PCI] Prefeitura de Cavalcante",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com-salarios-de-ate-5058",
-        "resumo": "Prefeitura de Cavalcante GO 28 vagas até R$ 5.058,08Nutricionista, ProfessorSuperior 21/01/2027",
+        "resumo": "Prefeitura de Cavalcante GO 28 vagas até R$ 5.058,08Nutricionista, ProfessorSuperior 20/01 a19/02/2027",
         "salario_texto": "R$ 5.058,08",
         "salario_numero": 5058.08,
         "uf": "GO",
-        "data_limite": "2027-01-21",
-        "data_texto": "21/01/2027"
+        "data_limite": "2026-01-20",
+        "data_texto": "20/01/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Formosa",
@@ -4602,7 +4752,7 @@
     {
         "titulo": "[PCI] Prefeitura de Silvânia",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
-        "resumo": "Prefeitura de Silvânia GO 261 vagas até R$ 4.648,64Vários CargosFundamental / Médio / Técnico / Superior 10/02 a04/03/2027",
+        "resumo": "Prefeitura de Silvânia GO 261 vagas até R$ 4.648,64Vários CargosFundamental Incompleto / Fundamental / Médio / Técnico / Superior 10/02 a04/03/2027",
         "salario_texto": "R$ 4.648,64",
         "salario_numero": 4648.64,
         "uf": "GO",
@@ -4638,6 +4788,16 @@
         "uf": "GO",
         "data_limite": "2027-01-05",
         "data_texto": "05/01/2027"
+    },
+    {
+        "titulo": "[PCI] Comando do 6º Distrito Naval da Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-selecao-para-14-vagas-e-cadastro-de-reserva-no-6-distrito-naval",
+        "resumo": "Comando do 6º Distrito Naval da Marinha do Brasil MS 14 vagasVários CargosFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "MS",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
     },
     {
         "titulo": "[PCI] Marinha do Brasil - Comando do 6º Distrito Naval",
@@ -4970,16 +5130,6 @@
         "data_texto": "31/12/2026"
     },
     {
-        "titulo": "[PCI] Prefeitura de Porto Esperidião",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-esperidiao-mt-suspende-processo-seletivo-antes-do-inicio-das-inscricoes",
-        "resumo": "Prefeitura de Porto Esperidião MT 72 vagas até R$ 4.008,25Vários CargosFundamental / Médio / Superior Suspenso",
-        "salario_texto": "R$ 4.008,25",
-        "salario_numero": 4008.25,
-        "uf": "MT",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[PCI] Prefeitura de Rio Branco e Câmara de Rio Branco",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-tem-concurso-publico-suspenso",
         "resumo": "Prefeitura de Rio Branco e Câmara de Rio Branco MT 57 vagas até R$ 6.206,13Vários CargosFundamental / Médio / Técnico / Superior Suspenso",
@@ -4988,6 +5138,16 @@
         "uf": "MT",
         "data_limite": null,
         "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Com9ºDN - Comando do 9º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/comando-do-9-distrito-naval-am-ro-abre-35-vagas-para-servico-militar-voluntario",
+        "resumo": "Com9ºDN - Comando do 9º Distrito Naval AM 35 vagasCabo, Marinheiro EspecializadoFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "AM",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
     },
     {
         "titulo": "[PCI] DPE - Defensoria Pública do Estado do Amazonas",
@@ -5130,6 +5290,16 @@
         "data_texto": null
     },
     {
+        "titulo": "[PCI] Com4ºDN - Comando do 4º Distrito Naval da Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem",
+        "resumo": "Com4ºDN - Comando do 4º Distrito Naval da Marinha do Brasil PA 27 vagasVários CargosFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "PA",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
+    },
+    {
         "titulo": "[PCI] SEMED - Secretaria Municipal de Educação de Anapu",
         "link": "https://www.pciconcursos.com.br/noticias/semed-de-anapu-pa-abre-processo-seletivo-com-370-vagas-na-educacao",
         "resumo": "SEMED - Secretaria Municipal de Educação de Anapu PA 370 vagas até R$ 2.565,31Vários CargosFundamental / Médio / Superior 27/12/2026",
@@ -5158,6 +5328,16 @@
         "uf": "PA",
         "data_limite": "2027-01-08",
         "data_texto": "08/01/2027"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Alta Floresta D'Oeste",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alta-floresta-doeste-ro-divulga-processo-seletivo-na-educacao",
+        "resumo": "Prefeitura de Alta Floresta D'Oeste RO 28 vagas até R$ 5.130,63Vários CargosFundamental Incompleto / Fundamental / Médio / Superior 28/12/2026 a08/01/2027",
+        "salario_texto": "R$ 5.130,63",
+        "salario_numero": 5130.63,
+        "uf": "RO",
+        "data_limite": "2026-12-28",
+        "data_texto": "28/12/2026"
     },
     {
         "titulo": "[PCI] Prefeitura de Alto Paraíso",
@@ -5350,6 +5530,26 @@
         "data_texto": "14/01/2027"
     },
     {
+        "titulo": "[PCI] Com2ºDN - Comando do 2º Distrito Naval",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se",
+        "resumo": "Com2ºDN - Comando do 2º Distrito Naval BA 65 vagasVários CargosFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "BA",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
+    },
+    {
+        "titulo": "[PCI] Comando do 2º Distrito Naval da Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia",
+        "resumo": "Comando do 2º Distrito Naval da Marinha do Brasil BA 24 vagasOficiais TemporáriosSuperior Prorrogado até11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "BA",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia",
         "link": "https://www.pciconcursos.com.br/noticias/cref13-ba-ba-abre-concurso-publico-com-vagas-de-nivel-superior-em-salvador",
         "resumo": "CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia BA 4 vagas + 25 vagas de CR até R$ 3.851,00Advogado, Agente de Orientação e Fiscalização, Assistente FinanceiroSuperior 04/01 a11/02/2027",
@@ -5510,11 +5710,31 @@
         "data_texto": "28/12/2026"
     },
     {
+        "titulo": "[PCI] ISGH - Hospital Regional do Vale do Jaguaribe",
+        "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vagas-para-medicos-com-salarios-de-10117-no-hospital-regional-do-vale-do-jaguaribe",
+        "resumo": "ISGH - Hospital Regional do Vale do Jaguaribe CE 2 vagas + CR até R$ 10.117,26Médico Cirurgião Torácico, Médico RadiologistaSuperior 31/12/2026",
+        "salario_texto": "R$ 10.117,26",
+        "salario_numero": 10117.26,
+        "uf": "CE",
+        "data_limite": "2026-12-31",
+        "data_texto": "31/12/2026"
+    },
+    {
         "titulo": "[PCI] ISGH - Instituto de Saúde e Gestão Hospitalar",
         "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-para-coordenador-de-psicologia-hospitalar-no-hrn",
         "resumo": "ISGH - Instituto de Saúde e Gestão Hospitalar CE 1 vaga até R$ 4.159,37Psicólogo(a)Superior Prorrogado até29/12/2026",
         "salario_texto": "R$ 4.159,37",
         "salario_numero": 4159.37,
+        "uf": "CE",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] ISGH - Instituto de Saúde e Gestão Hospitalar",
+        "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos",
+        "resumo": "ISGH - Instituto de Saúde e Gestão Hospitalar CE 2 vagas + CR até R$ 11.306,51Analista Contábil I, Médico Cardiologista para EcocardiogramaSuperior Prorrogado até31/12/2026",
+        "salario_texto": "R$ 11.306,51",
+        "salario_numero": 11306.51,
         "uf": "CE",
         "data_limite": null,
         "data_texto": null
@@ -5540,6 +5760,16 @@
         "data_texto": "25/12/2026"
     },
     {
+        "titulo": "[PCI] ISGH - Instituto de Saúde e Gestão Hospitalar",
+        "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-humano-ii",
+        "resumo": "ISGH - Instituto de Saúde e Gestão Hospitalar CE 1 vaga + CR até R$ 3.770,56Analista de Desenvolvimento Humano IISuperior 30/12/2026",
+        "salario_texto": "R$ 3.770,56",
+        "salario_numero": 3770.56,
+        "uf": "CE",
+        "data_limite": "2026-12-30",
+        "data_texto": "30/12/2026"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Aracati",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aracati-ce-abre-concursos-para-agente-comunitario-de-saude-e-interprete-de-libras",
         "resumo": "Prefeitura de Aracati CE 60 vagas até R$ 3.242,00Agente Comunitário de Saúde, Tradutor e Intérprete de LibrasMédio / Técnico 07/01/2027",
@@ -5558,6 +5788,16 @@
         "uf": "CE",
         "data_limite": null,
         "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Itaitinga",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+        "resumo": "Prefeitura de Itaitinga CE 328 vagas até R$ 8.977,95Vários CargosMédio / Técnico / Superior 25/01/2027",
+        "salario_texto": "R$ 8.977,95",
+        "salario_numero": 8977.95,
+        "uf": "CE",
+        "data_limite": "2027-01-25",
+        "data_texto": "25/01/2027"
     },
     {
         "titulo": "[PCI] Prefeitura de Jaguaretama",
@@ -5698,16 +5938,6 @@
         "uf": "MA",
         "data_limite": null,
         "data_texto": null
-    },
-    {
-        "titulo": "[PCI] SEAP - Secretaria de Estado de Administração Penitenciária",
-        "link": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-9-processos-seletivos-para-cadastro-reserva-em-unidades-prisionais",
-        "resumo": "SEAP - Secretaria de Estado de Administração Penitenciária MA Cadastro reserva até R$ 3.644,68Auxiliar Penitenciário Temporário, Especialista Penitenciário, Técnico Penitenciário AdministrativoMédio / Superior 24/12/2026",
-        "salario_texto": "R$ 3.644,68",
-        "salario_numero": 3644.68,
-        "uf": "MA",
-        "data_limite": "2026-12-24",
-        "data_texto": "24/12/2026"
     },
     {
         "titulo": "[PCI] SEAP - Secretaria de Estado de Administração Penitenciária",
@@ -6080,6 +6310,16 @@
         "data_texto": "25/12/2026"
     },
     {
+        "titulo": "[PCI] Prefeitura de Conceição do Canindé",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-conceicao-do-caninde-pi-abre-selecao-com-65-vagas-e-cadastro-reserva",
+        "resumo": "Prefeitura de Conceição do Canindé PI 65 vagas até R$ 2.565,32Vários CargosFundamental / Médio / Superior 07/01/2027",
+        "salario_texto": "R$ 2.565,32",
+        "salario_numero": 2565.32,
+        "uf": "PI",
+        "data_limite": "2027-01-07",
+        "data_texto": "07/01/2027"
+    },
+    {
         "titulo": "[PCI] Prefeitura de Cristino Castro",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cristino-castro-pi-abre-processo-seletivo-com-128-vagas-e-salarios-de-ate-2565",
         "resumo": "Prefeitura de Cristino Castro PI 128 vagas até R$ 2.565,31Vários CargosMédio / Superior 04 a15/01/2027",
@@ -6181,8 +6421,8 @@
     },
     {
         "titulo": "[PCI] SimPIAUÍ - Seleções Integradas de Municípios do Piauí",
-        "link": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1744-vagas-em-28-municipios",
-        "resumo": "SimPIAUÍ - Seleções Integradas de Municípios do Piauí PI 1744 vagas até R$ 12750,00Vários CargosFundamental / Médio / Técnico / Superior 06 a30/01/2027",
+        "link": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+        "resumo": "SimPIAUÍ - Seleções Integradas de Municípios do Piauí PI 1883 vagas até R$ 12750,00Vários CargosFundamental / Médio / Técnico / Superior 06 a30/01/2027",
         "salario_texto": "R$ 12750,00",
         "salario_numero": 12750.0,
         "uf": "PI",
@@ -6218,6 +6458,16 @@
         "uf": "RN",
         "data_limite": "2026-12-28",
         "data_texto": "28/12/2026"
+    },
+    {
+        "titulo": "[PCI] Com3ºDN - Comando do 3º Distrito Naval da Marinha do Brasil",
+        "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rn-ce-pe-e-al-abre-selecao-com-106-vagas-de-nivel-fundamental-e-medio-tecnico",
+        "resumo": "Com3ºDN - Comando do 3º Distrito Naval da Marinha do Brasil RN 106 vagasVários CargosFundamental / Médio / Técnico 03/02/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "RN",
+        "data_limite": "2027-02-03",
+        "data_texto": "03/02/2027"
     },
     {
         "titulo": "[PCI] DPE/RN - Defensoria Pública do Estado do Rio Grande do Norte",
@@ -6260,16 +6510,6 @@
         "data_texto": "08/01/2027"
     },
     {
-        "titulo": "[PCI] Prefeitura de Janduís",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-janduis-rn-abre-processo-seletivo-para-preencher-8-vagas-temporarias",
-        "resumo": "Prefeitura de Janduís RN 8 vagas até R$ 2.532,81Técnico de Referência, Educador Social, Assistente SocialMédio / Superior 24/12/2026",
-        "salario_texto": "R$ 2.532,81",
-        "salario_numero": 2532.81,
-        "uf": "RN",
-        "data_limite": "2026-12-24",
-        "data_texto": "24/12/2026"
-    },
-    {
         "titulo": "[PCI] Prefeitura de Jardim do Seridó",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-abre-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
         "resumo": "Prefeitura de Jardim do Seridó RN 25 vagas até R$ 10.000,00Vários CargosFundamental / Médio / Técnico / Superior 28/12/2026",
@@ -6298,6 +6538,16 @@
         "uf": "RN",
         "data_limite": "2026-12-29",
         "data_texto": "29/12/2026"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Santana do Seridó",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-serido-rn-reabre-concurso-publico-para-odontologo",
+        "resumo": "Prefeitura de Santana do Seridó RN 1 vaga até R$ 2.183,09OdontólogoSuperior Reaberto até07/01/2027",
+        "salario_texto": "R$ 2.183,09",
+        "salario_numero": 2183.09,
+        "uf": "RN",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] Sebrae/SE - Serviço de Apoio às Micro e Pequenas Empresas de Sergipe",
@@ -7190,9 +7440,19 @@
         "data_texto": null
     },
     {
+        "titulo": "[JC] Oferta Relâmpago: 57% de desconto no Galaxy S25 Edge da Samsung",
+        "link": "https://jcconcursos.com.br/noticia/ofertas/oferta-relampago-57-de-desconto-no-galaxy-s25-edge-da-samsung-792-147311",
+        "resumo": "Oferta Relâmpago: 57% de desconto no Galaxy S25 Edge da SamsungOfertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProO...",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "Nacional/Outros",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[JC] Ofertas do dia: descontos de até 47% na caixa Boombox 4 da JBL",
         "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-do-dia-descontos-de-ate-47-na-caixa-boombox-4-da-jbl-791-147310",
-        "resumo": "Ofertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProOfertas do dia: copo térmico da Stanley com desconto de 60%Ofert...",
+        "resumo": "Oferta Relâmpago: 57% de desconto no Galaxy S25 Edge da SamsungOfertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProO...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
@@ -7202,7 +7462,7 @@
     {
         "titulo": "[JC] Ofertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA Pro",
         "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-do-dia-47-de-desconto-no-ar-condicionado-samsung-windfree-ia-pro-786-147247",
-        "resumo": "Ofertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProOfertas do dia: copo térmico da Stanley com desconto de 60%Ofert...",
+        "resumo": "Oferta Relâmpago: 57% de desconto no Galaxy S25 Edge da SamsungOfertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProO...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
@@ -7212,17 +7472,7 @@
     {
         "titulo": "[JC] Ofertas do dia: copo térmico da Stanley com desconto de 60%",
         "link": "https://jcconcursos.com.br/noticia/ofertas/ofertas-do-dia-copo-termico-da-stanley-com-desconto-de-60-790-147284",
-        "resumo": "Ofertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProOfertas do dia: copo térmico da Stanley com desconto de 60%Ofert...",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
-        "uf": "Nacional/Outros",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[JC] Oferta Relâmpago: desconto de 43% na caixa PartyBox Club 120 da JBL",
-        "link": "https://jcconcursos.com.br/noticia/ofertas/oferta-relampago-desconto-de-43-na-caixa-partybox-club-120-da-jbl-787-147265",
-        "resumo": "Ofertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProOfertas do dia: copo térmico da Stanley com desconto de 60%Ofert...",
+        "resumo": "Oferta Relâmpago: 57% de desconto no Galaxy S25 Edge da SamsungOfertas do dia: descontos de até 47% na caixa Boombox 4 da JBLOfertas do dia: 47% de desconto no ar condicionado Samsung WindFree IA ProO...",
         "salario_texto": "Salário não informado",
         "salario_numero": 0,
         "uf": "Nacional/Outros",
