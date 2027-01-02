@@ -610,16 +610,6 @@
         "data_texto": null
     },
     {
-        "titulo": "[PCI] Prefeitura da Estância Turística de Brotas",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brotas-sp-abre-concurso-publico-para-guarda-civil-municipal",
-        "resumo": "Prefeitura da Estância Turística de Brotas SP 1 vaga até R$ 2.614,88Guarda Civil MunicipalEnsino Médio 01/01/2027",
-        "salario_texto": "R$ 2.614,88",
-        "salario_numero": 2614.88,
-        "uf": "SP",
-        "data_limite": "2027-01-01",
-        "data_texto": "01/01/2027"
-    },
-    {
         "titulo": "[PCI] Prefeitura da Estância Turística de São Roque",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-roque-sp-prorroga-inscricoes-de-concurso-publico-para-guarda-civil-municipal",
         "resumo": "Prefeitura da Estância Turística de São Roque SP 30 vagas até R$ 2.220,94Guarda Civil Municipal de 3ª ClasseEnsino Médio Reaberto até11/01/2027",
@@ -721,7 +711,7 @@
     },
     {
         "titulo": "[PCI] Prefeitura de Campina do Monte Alegre",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-abre-selecao-para-todos-os-niveis-de-escolaridade",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-retifica-selecao-para-todos-os-niveis-de-escolaridade",
         "resumo": "Prefeitura de Campina do Monte Alegre SP 2 vagas até R$ 1.769,34Vários CargosFundamental / Médio / Superior 04/01/2027",
         "salario_texto": "R$ 1.769,34",
         "salario_numero": 1769.34,
@@ -1351,7 +1341,7 @@
     },
     {
         "titulo": "[PCI] IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
-        "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior",
+        "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-40-vagas-para-professores",
         "resumo": "IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense RJ 40 vagas até R$ 13.753,96ProfessorSuperior 18/01/2027",
         "salario_texto": "R$ 13.753,96",
         "salario_numero": 13753.96,
@@ -1401,7 +1391,7 @@
     },
     {
         "titulo": "[PCI] IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
-        "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas",
+        "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-91-vagas-para-tecnicos-e-analistas",
         "resumo": "IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense RJ 91 vagas até R$ 5.215,39Vários CargosMédio / Técnico / Superior 18/01/2027",
         "salario_texto": "R$ 5.215,39",
         "salario_numero": 5215.39,
@@ -1421,7 +1411,7 @@
     },
     {
         "titulo": "[PCI] Prefeitura de Angra dos Reis",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-200-vagas-e-250-em-cadastro-reserva",
         "resumo": "Prefeitura de Angra dos Reis RJ 200 vagas até R$ 3.872,27Guarda Civil MunicipalEnsino Médio Prorrogado até05/01/2027",
         "salario_texto": "R$ 3.872,27",
         "salario_numero": 3872.27,
@@ -2370,6 +2360,26 @@
         "data_texto": null
     },
     {
+        "titulo": "[PCI] Prefeitura de Piau",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piau-mg-abre-selecao-para-area-da-educacao-com-salarios-de-ate-3963",
+        "resumo": "Prefeitura de Piau MG 11 vagas até R$ 3.963,71Vários CargosFundamental / Médio / Superior 06 a07/01/2027",
+        "salario_texto": "R$ 3.963,71",
+        "salario_numero": 3963.71,
+        "uf": "MG",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Piau",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piau-mg-abre-vagas-de-nivel-superior-para-a-area-da-educacao",
+        "resumo": "Prefeitura de Piau MG 2 vagas até R$ 2.784,00Psicólogo Escolar, FonoaudiólogoSuperior 06 a07/01/2027",
+        "salario_texto": "R$ 2.784,00",
+        "salario_numero": 2784.0,
+        "uf": "MG",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] Prefeitura de Piedade do Rio Grande",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piedade-do-rio-grande-mg-abre-selecao-com-salarios-de-3242-para-agentes-de-saude-e-endemias",
         "resumo": "Prefeitura de Piedade do Rio Grande MG 5 vagas até R$ 3.242,00Agente Comunitário de Saúde, Agente de Combate às EndemiasEnsino Médio Prorrogado de27/01 a25/02/2027",
@@ -2480,16 +2490,6 @@
         "data_texto": "21/01/2027"
     },
     {
-        "titulo": "[PCI] Prefeitura de São João do Paraíso",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao",
-        "resumo": "Prefeitura de São João do Paraíso MG Cadastro reserva até R$ 3.078,37Vários CargosFundamental / Médio / Superior Prorrogado até01/01/2027",
-        "salario_texto": "R$ 3.078,37",
-        "salario_numero": 3078.37,
-        "uf": "MG",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[PCI] Prefeitura de São José do Divino",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos",
         "resumo": "Prefeitura de São José do Divino MG 64 vagas até R$ 3.242,00Vários CargosFundamental / Médio / Técnico / Superior 11/01 a10/02/2027",
@@ -2595,6 +2595,16 @@
         "resumo": "Secretaria Municipal de Educação de Nanuque MG Vagas até R$ 7.420,14Vários CargosFundamental / Médio / Técnico / Superior 06 a12/01/2027",
         "salario_texto": "R$ 7.420,14",
         "salario_numero": 7420.14,
+        "uf": "MG",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
+        "titulo": "[PCI] Secretaria Municipal de Educação de Veredinha",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veredinha-mg-abre-processo-seletivo-para-cadastro-de-reserva-na-educacao",
+        "resumo": "Secretaria Municipal de Educação de Veredinha MG CR até R$ 3.078,37Vários CargosFundamental / Médio / Superior 04 a10/01/2027",
+        "salario_texto": "R$ 3.078,37",
+        "salario_numero": 3078.37,
         "uf": "MG",
         "data_limite": null,
         "data_texto": null
@@ -3362,9 +3372,9 @@
     {
         "titulo": "[PCI] Prefeitura de Capão Bonito do Sul",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-e-processo-seletivo-com-28-vagas-totais",
-        "resumo": "Prefeitura de Capão Bonito do Sul RS 28 vagas até R$ 7.013,27Vários CargosFundamental / Médio / Técnico / Superior 21/01/2027",
-        "salario_texto": "R$ 7.013,27",
-        "salario_numero": 7013.27,
+        "resumo": "Prefeitura de Capão Bonito do Sul RS 28 vagas até R$ 8.177,09Vários CargosFundamental / Médio / Técnico / Superior 21/01/2027",
+        "salario_texto": "R$ 8.177,09",
+        "salario_numero": 8177.09,
         "uf": "RS",
         "data_limite": "2027-01-21",
         "data_texto": "21/01/2027"
@@ -4632,7 +4642,7 @@
     {
         "titulo": "[PCI] CONFEF - Conselho Federal de Educação Física",
         "link": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
-        "resumo": "CONFEF - Conselho Federal de Educação Física DF 32 vagas até R$ 9.350,00Vários CargosMédio / Superior 11/01/2027",
+        "resumo": "CONFEF - Conselho Federal de Educação Física DF 32 vagas até R$ 9.350,00Vários CargosMédio / Técnico / Superior 11/01/2027",
         "salario_texto": "R$ 9.350,00",
         "salario_numero": 9350.0,
         "uf": "DF",
@@ -5018,6 +5028,16 @@
         "uf": "MS",
         "data_limite": null,
         "data_texto": null
+    },
+    {
+        "titulo": "[PCI] SED - Secretaria de Estado de Educação",
+        "link": "https://www.pciconcursos.com.br/noticias/sed-ms-abre-selecao-para-profissionais-de-nivel-superior-na-educacao-profissional",
+        "resumo": "SED - Secretaria de Estado de Educação MS Cadastro de reservaCoordenador técnico de curso, Docente, Supervisor de estágio curricular obrigatórioSuperior 11/01/2027",
+        "salario_texto": "Salário não informado",
+        "salario_numero": 0,
+        "uf": "MS",
+        "data_limite": "2027-01-11",
+        "data_texto": "11/01/2027"
     },
     {
         "titulo": "[PCI] SEMMA - Secretaria Municipal de Meio Ambiente de Paranaíba",
@@ -5701,13 +5721,13 @@
     },
     {
         "titulo": "[PCI] Prefeitura de São Miguel dos Milagres",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-retifica-concurso-publico-para-diversos-cargos",
-        "resumo": "Prefeitura de São Miguel dos Milagres AL 231 vagas até R$ 10.000,00Vários CargosFundamental / Médio / Técnico / Superior 23/12/2026",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-reabre-inscricoes-de-concurso-publico",
+        "resumo": "Prefeitura de São Miguel dos Milagres AL 231 vagas até R$ 10.000,00Vários CargosFundamental / Médio / Técnico / Superior Reaberto até14/01/2027",
         "salario_texto": "R$ 10.000,00",
         "salario_numero": 10000.0,
         "uf": "AL",
-        "data_limite": "2026-12-23",
-        "data_texto": "23/12/2026"
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] SEMED - Secretaria Municipal de Educação de Rio Largo",
@@ -5808,6 +5828,16 @@
         "uf": "BA",
         "data_limite": "2027-01-11",
         "data_texto": "11/01/2027"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Jequié",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequie-ba-abre-selecao-com-19-vagas-e-cadastro-reserva-para-nivel-medio",
+        "resumo": "Prefeitura de Jequié BA 19 vagas até R$ 1.621,00Instrutor, Tradutor/Intérprete de Libras Escolar, Monitor de Transporte EscolarEnsino Médio 06/01/2027",
+        "salario_texto": "R$ 1.621,00",
+        "salario_numero": 1621.0,
+        "uf": "BA",
+        "data_limite": "2027-01-06",
+        "data_texto": "06/01/2027"
     },
     {
         "titulo": "[PCI] Prefeitura de Jiquiriçá",
@@ -5930,16 +5960,6 @@
         "data_texto": "07/01/2027"
     },
     {
-        "titulo": "[PCI] Prefeitura de Boa Viagem",
-        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
-        "resumo": "Prefeitura de Boa Viagem CE 1001 vagas até R$ 14.718,92Vários CargosFundamental / Médio / Superior Prorrogado até17/12/2026",
-        "salario_texto": "R$ 14.718,92",
-        "salario_numero": 14718.92,
-        "uf": "CE",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
         "titulo": "[PCI] Prefeitura de Cariús",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares",
         "resumo": "Prefeitura de Cariús CE Vagas não informadasDiretor EscolarSuperior 05/01/2027",
@@ -5992,7 +6012,7 @@
     {
         "titulo": "[PCI] Prefeitura de Itapajé",
         "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapaje-ce-abre-selecao-com-salarios-de-ate-2565",
-        "resumo": "Prefeitura de Itapajé CE Vagas até R$ 2.565,32Motorista D, Professor de Educação BásicaFundamental / Superior Incompleto / Superior 06/01/2027",
+        "resumo": "Prefeitura de Itapajé CE CR até R$ 2.565,32Motorista D, Professor de Educação BásicaFundamental / Superior Incompleto / Superior 06/01/2027",
         "salario_texto": "R$ 2.565,32",
         "salario_numero": 2565.32,
         "uf": "CE",
@@ -6190,6 +6210,16 @@
         "data_texto": "11/01/2027"
     },
     {
+        "titulo": "[PCI] Senac - Serviço Nacional de Aprendizagem Comercial",
+        "link": "https://www.pciconcursos.com.br/noticias/senac-ma-prorroga-inscricoes-de-processo-seletivo-com-salarios-de-ate-7289",
+        "resumo": "Senac - Serviço Nacional de Aprendizagem Comercial MA 6 vagas até R$ 7.289,03Vários CargosMédio / Técnico / Superior Prorrogado até04/01/2027",
+        "salario_texto": "R$ 7.289,03",
+        "salario_numero": 7289.03,
+        "uf": "MA",
+        "data_limite": null,
+        "data_texto": null
+    },
+    {
         "titulo": "[PCI] SEAD - Secretaria de Estado da Administração",
         "link": "https://www.pciconcursos.com.br/noticias/concurso-da-sead-ma-que-inclui-a-seduc-e-suspenso-pelo-tce-ma",
         "resumo": "SEAD - Secretaria de Estado da Administração MA 2317 vagas até R$ 14.950,78Vários CargosMédio / Técnico / Superior Suspenso",
@@ -6218,6 +6248,16 @@
         "uf": "PB",
         "data_limite": null,
         "data_texto": null
+    },
+    {
+        "titulo": "[PCI] FUNESC - Fundação Espaço Cultural da Paraíba",
+        "link": "https://www.pciconcursos.com.br/noticias/funesc-pb-abre-selecao-para-monitores-bolsistas-com-remuneracao-de-ate-2000",
+        "resumo": "FUNESC - Fundação Espaço Cultural da Paraíba PB 7 vagas até R$ 2.000,00MonitorNão informada 17/01/2027",
+        "salario_texto": "R$ 2.000,00",
+        "salario_numero": 2000.0,
+        "uf": "PB",
+        "data_limite": "2027-01-17",
+        "data_texto": "17/01/2027"
     },
     {
         "titulo": "[PCI] Prefeitura de Campina Grande",
@@ -6488,6 +6528,16 @@
         "uf": "PI",
         "data_limite": "2027-01-04",
         "data_texto": "04/01/2027"
+    },
+    {
+        "titulo": "[PCI] Prefeitura de Capitão Gervásio Oliveira",
+        "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-reabre-inscricoes-de-selecao-com-44-vagas",
+        "resumo": "Prefeitura de Capitão Gervásio Oliveira PI 44 vagas até R$ 2.565,32Vários CargosFundamental / Médio / Superior Reaberto até04/01/2027",
+        "salario_texto": "R$ 2.565,32",
+        "salario_numero": 2565.32,
+        "uf": "PI",
+        "data_limite": null,
+        "data_texto": null
     },
     {
         "titulo": "[PCI] Prefeitura de Conceição do Canindé",
@@ -7265,16 +7315,6 @@
         "resumo": "Prefeitura de Bauru (SP) 2027 Concurso Aberto Concurso da Prefeitura de Bauru SP oferece 15 vagas que pagam até R$ 6,1 mil Ensino Médio | Ensino Superior...",
         "salario_texto": "R$ 6,1",
         "salario_numero": 6.1,
-        "uf": "SP",
-        "data_limite": null,
-        "data_texto": null
-    },
-    {
-        "titulo": "[JC] Concurso Brotas SP: inscrições abertas para cargo de guarda civil municipal",
-        "link": "https://jcconcursos.com.br/noticia/concursos/concurso-brotas-sp-inscricoes-abertas-para-cargo-de-guarda-civil-municipal-146722",
-        "resumo": "Prefeitura de Brotas (SP) 2026 Concurso Aberto Concurso Brotas SP: inscrições abertas para cargo de guarda civil municipal Ensino Médio...",
-        "salario_texto": "Salário não informado",
-        "salario_numero": 0,
         "uf": "SP",
         "data_limite": null,
         "data_texto": null
